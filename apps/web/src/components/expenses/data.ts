@@ -1,0 +1,6 @@
+import { z } from 'zod';
+export const categorySchema = z.object({ id: z.string(), name: z.string(), color: z.string(), sort_order: z.number() });
+export const transactionSchema = z.object({ id: z.string(), name: z.string(), date: z.string(), flow: z.enum(['income', 'outcome', 'reserved']), amount_idr: z.number(), description: z.string(), category_ids: z.array(z.string()), primary_category_id: z.string(), project_id: z.string().nullable(), area_id: z.string().nullable(), time_block_id: z.string().nullable(), is_auto_reserved: z.boolean(), deleted_at: z.string().nullable() });
+export const usageSchema = categorySchema.extend({ used: z.number(), budget: z.number().nullable(), ratio: z.number().nullable(), indicator: z.enum(['normal', 'warning', 'danger']) });
+export const financeSchema = z.object({ transactions: z.array(transactionSchema), categories: z.array(categorySchema), month: z.string(), today: z.string(), overview: z.object({ income: z.number(), outcome: z.number(), reserved: z.number(), reserved_manual: z.number(), available: z.number(), budgets: z.array(usageSchema), donut: z.array(z.object({ category_id: z.string(), amount_idr: z.number() })) }) });
+export type Transaction = z.infer<typeof transactionSchema>;

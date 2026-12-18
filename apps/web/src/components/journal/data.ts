@@ -1,0 +1,8 @@
+import { z } from 'zod';
+export const sectionSchema = z.object({ id: z.string(), label: z.string(), type: z.enum(['text', 'list', 'checklist']), position: z.number(), builtin: z.boolean() });
+export const templateSchema = z.object({ id: z.string(), sections: z.array(sectionSchema) });
+export const entrySchema = z.object({ id: z.string(), date: z.string(), title: z.string(), mood: z.string(), sections: z.record(z.string(), z.union([z.string(), z.array(z.string()), z.array(z.object({ text: z.string(), done: z.boolean() }))])), body_md: z.string(), project_id: z.string().nullable(), area_id: z.string().nullable(), updated_at: z.string(), deleted_at: z.string().nullable() });
+export type Entry = z.infer<typeof entrySchema>;
+export const summarySchema = z.object({ time: z.array(z.object({ tag_id: z.string(), name: z.string(), minutes: z.number() })), tasks_created: z.number(), tasks_done: z.number(), habits_done: z.number(), habits_total: z.number(), expense_total: z.number().nullable(), expense_available: z.boolean(), mood_average: z.number().nullable(), wins: z.array(z.string()), projects: z.array(z.object({ id: z.string(), name: z.string() })), areas: z.array(z.object({ id: z.string(), name: z.string() })) });
+export const reviewSchema = z.object({ id: z.string().nullable(), type: z.enum(['week', 'month']), period_start: z.string(), period_end: z.string(), reflection_md: z.string(), summary: summarySchema });
+export const journalSchema = z.object({ entries: z.array(entrySchema), template: templateSchema, mood_scores: z.record(z.string(), z.number()), summary: summarySchema, reviews: z.array(z.object({ id: z.string(), type: z.enum(['week', 'month']), period_start: z.string(), period_end: z.string(), reflection_md: z.string() })) });

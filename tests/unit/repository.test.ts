@@ -1,0 +1,83 @@
+import { afterEach, beforeEach, expect, test } from 'vitest';
+import { mkdirSync, mkdtempSync, rmSync } from 'node:fs';
+import path from 'node:path';
+import { migrate } from 'drizzle-orm/better-sqlite3/migrator';
+import { eq } from 'drizzle-orm';
+import { ulid } from 'ulid';
+import { connectDatabase } from '../../apps/web/src/db/connection';
+import { seedTimeMapping } from '../../apps/web/src/db/seed';
+import { activeTimer, settings, tags, timeBlocks, tagCategories } from '../../apps/web/src/db/schema';
+import { TimeRepository } from '../../apps/web/src/lib/api/repository';
+import { blockCollection, blockItem, catalogCollection, catalogItem, handle, setTestRepository } from '../../apps/web/src/lib/api/handlers';
+import { localToUtc } from '../../apps/web/src/lib/time/clock';
+let directory: string; let connection: ReturnType<typeof connectDatabase>; let repo: TimeRepository; let tag: string;
+const time = (value: string) => localToUtc(`2026-12-02T${value}:00`);
+const body = (start = '08:00', end = '09:00') => ({ layer: 'actual' as const, tag_id: tag, start_at: time(start), end_at: time(end) });
+const request = (method: string, data?: unknown, query = '') => new Request(`http://localhost/api/test${query}`, { method, ...(data === undefined ? {} : { headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) }) });
+beforeEach(() => {
+  const temp = path.join(process.env.LOCALAPPDATA ?? process.cwd(), 'Temp', 'opencode'); mkdirSync(temp, { recursive: true });
+  directory = mkdtempSync(path.join(temp, 'time-db-')); connection = connectDatabase(path.join(directory, 'app.db'));
+  migrate(connection.db, { migrationsFolder: path.resolve('apps/web/src/db/migrations') }); seedTimeMapping(connection.db);
+  repo = new TimeRepository(connection.db, () => new Date(time('11:46'))); tag = connection.db.select().from(tags).all()[0].id; setTestRepository(repo);
+});
+afterEach(() => { setTestRepository(undefined); connection.sqlite.close(); rmSync(directory, { recursive: true, force: true }); });
+test('seed is idempotent, creates 13 tags, keeps configured sleep setting and no rules', () => {
+  seedTimeMapping(connection.db); expect(connection.db.select().from(tags).all()).toHaveLength(13);
+  expect(connection.db.select().from(tagCategories).all()).toHaveLength(5);
+  const sleep = connection.db.select().from(settings).where(eq(settings.key, 'sleep_tag_id')).get()?.value;
+  expect(connection.db.select().from(tags).where(eq(tags.id, String(sleep))).get()?.name).toBe('Tidur');
+  connection.db.update(settings).set({ value: tag }).where(eq(settings.key, 'sleep_tag_id')).run(); seedTimeMapping(connection.db);
+  expect(connection.db.select().from(settings).where(eq(settings.key, 'sleep_tag_id')).get()?.value).toBe(tag);
+});
+test('database CHECK and INSERT/UPDATE triggers defend direct writes, layers remain independent', () => {
+  const [a] = repo.create(body()); const [b] = repo.create(body('09:00', '10:00'));
+  const copy = { ...a, id: ulid() };
+  expect(() => connection.db.insert(timeBlocks).values(copy).run()).toThrow('BLOCK_OVERLAP');
+  expect(() => connection.db.update(timeBlocks).set({ start_at: time('08:30') }).where(eq(timeBlocks.id, b.id)).run()).toThrow('BLOCK_OVERLAP');
+  connection.db.insert(timeBlocks).values({ ...copy, layer: 'plan' }).run();
+  expect(() => connection.db.insert(timeBlocks).values({ ...copy, id: ulid(), start_at: time('10:05'), end_at: time('11:00') }).run()).toThrow('CHECK');
+  expect(() => connection.db.insert(timeBlocks).values({ ...copy, id: ulid(), start_at: 'invalid', end_at: 'invalid' }).run()).toThrow('CHECK');
+  expect(() => connection.db.insert(timeBlocks).values({ ...copy, id: ulid(), tag_id: ulid(), start_at: time('10:00'), end_at: time('11:00') }).run()).toThrow('FOREIGN KEY');
+});
+test('create and update midnight groups are transactional, delete supports both or single', () => {
+  const midnight = { ...body(), start_at: localToUtc('2026-12-01T22:00'), end_at: time('04:10') };
+  const parts = repo.create(midnight); expect(parts).toHaveLength(2);
+  expect(() => repo.update(parts[1].id, { end_at: time('12:00'), apply_to_group: true })).toThrow('waktu sekarang');
+  expect(connection.db.select().from(timeBlocks).all()).toEqual(parts);
+  const updated = repo.update(parts[0].id, { title: 'Tidur', apply_to_group: true }); expect(updated.every(b => b.title === 'Tidur')).toBe(true);
+  expect(repo.remove(updated[0].id, false)).toHaveLength(1); expect(repo.remove(updated[1].id)).toHaveLength(1);
+  expect(connection.db.select().from(timeBlocks).all()).toEqual([]);
+});
+test('database enforces one timer, repository blocks edits/deletes in timer span', () => {
+  const [b] = repo.create(body('10:00', '11:00')); const now = time('11:46');
+  const timer = { id: ulid(), tag_id: tag, started_at: time('10:12'), created_at: now, updated_at: now };
+  connection.db.insert(activeTimer).values(timer).run();
+  expect(() => connection.db.insert(activeTimer).values({ ...timer, id: ulid() }).run()).toThrow('UNIQUE');
+  expect(() => repo.remove(b.id)).toThrow('Rentang ini sedang dipakai timer.');
+  expect(() => repo.update(b.id, { note: 'edit', apply_to_group: false })).toThrow('Rentang ini sedang dipakai timer.');
+});
+test('route handlers validate Zod, exact domain errors, CRUD and range filters', async () => {
+  const response = await handle(() => blockCollection(request('POST', body()))); expect(response.status).toBe(200);
+  const [created] = await response.json() as { id: string }[];
+  const overlap = await handle(() => blockCollection(request('POST', body()))); expect(overlap.status).toBe(409); expect((await overlap.json()).error.code).toBe('BLOCK_OVERLAP');
+  const future = await handle(() => blockCollection(request('POST', body('11:00', '11:50')))); expect((await future.json()).error.message).toContain('11.40');
+  for (const data of [{ ...body(), tag_id: undefined }, { ...body(), tag_ids: [tag, tag] }, { ...body(), tag_id: null }]) expect((await (await handle(() => blockCollection(request('POST', data)))).json()).error.code).toBe('INVALID_TAG_COUNT');
+  expect((await handle(() => blockCollection(request('POST', { ...body(), extra: true })))).status).toBe(400);
+  const query = `?layer=actual&from=${encodeURIComponent(time('08:30'))}&to=${encodeURIComponent(time('10:00'))}`;
+  expect(await blockCollection(request('GET', undefined, query))).toHaveLength(1);
+  expect((await handle(() => blockCollection(request('GET', undefined, '?layer=realization')))).status).toBe(400);
+  expect((await handle(() => blockItem(request('GET'), created.id))).status).toBe(200);
+  expect((await handle(() => blockItem(request('PATCH', { note: 'updated' }), created.id))).status).toBe(200);
+  expect((await handle(() => blockItem(request('DELETE'), created.id))).status).toBe(200);
+  expect((await handle(() => blockItem(request('GET'), created.id))).status).toBe(404);
+});
+test('catalog CRUD, archive used tag, forbid deletion of used tags/categories', async () => {
+  const category = await catalogCollection(request('POST', { name: 'Uji', kind: 'neutral', color: '#123456' }), 'tag-categories') as { id: string };
+  const item = await catalogCollection(request('POST', { name: 'Tag Uji', category_id: category.id, color: '#123456' }), 'tags') as { id: string };
+  expect((await handle(() => catalogItem(request('DELETE'), category.id, 'tag-categories'))).status).toBe(409);
+  const [b] = repo.create({ ...body(), tag_id: item.id });
+  expect((await handle(() => catalogItem(request('DELETE'), item.id, 'tags'))).status).toBe(409);
+  await catalogItem(request('PATCH', { archived_at: time('11:40') }), item.id, 'tags');
+  expect(() => repo.create({ ...body('09:00', '10:00'), tag_id: item.id })).toThrow('Input tidak valid.');
+  repo.remove(b.id); await catalogItem(request('DELETE'), item.id, 'tags'); await catalogItem(request('DELETE'), category.id, 'tag-categories');
+});

@@ -1,0 +1,8 @@
+import { z } from 'zod';
+import { api } from '../calendar/data';
+export const areaSchema = z.object({ id: z.string(), name: z.string(), description: z.string().nullable(), icon: z.string().nullable(), archived_at: z.string().nullable() });
+export const projectSchema = areaSchema.omit({ icon: true }).extend({ status: z.enum(['planning', 'active', 'on_hold', 'completed']), area_id: z.string().nullable(), start_date: z.string().nullable(), due_date: z.string().nullable() });
+export const taskSchema = z.object({ id: z.string(), title: z.string(), notes: z.string(), status: z.enum(['inbox', 'in_progress', 'hold', 'completed', 'canceled']), priority: z.enum(['low', 'medium', 'high']), due_date: z.string().nullable(), completed_at: z.string().nullable(), parent_task_id: z.string().nullable(), project_id: z.string().nullable(), area_id: z.string().nullable(), series_id: z.string().nullable(), estimate_min: z.number().nullable(), archived_at: z.string().nullable(), progress: z.object({ total: z.number(), completed: z.number(), pct: z.number().nullable() }), checklist: z.array(z.object({ id: z.string(), text: z.string(), done: z.boolean(), position: z.number() })) });
+export const tasksSchema = z.object({ tasks: z.array(taskSchema), series: z.array(z.object({ id: z.string(), frequency: z.enum(['daily', 'weekly']), weekdays: z.array(z.number()), until: z.string().nullable() })) });
+export type Task = z.infer<typeof taskSchema>;
+export async function mutate(url: string, method: string, body?: unknown) { return api(url, z.unknown(), { method, headers: { 'Content-Type': 'application/json' }, ...(body !== undefined ? { body: JSON.stringify(body) } : {}) }); }

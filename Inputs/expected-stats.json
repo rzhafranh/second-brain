@@ -1,0 +1,5116 @@
+{
+ "meta": {
+  "classification": "INTERNAL",
+  "window": [
+   "2026-11-02",
+   "2026-12-01"
+  ],
+  "reference_now": "2026-12-02T09:00:00+07:00",
+  "note": "Dihasilkan oleh compute_expected_stats.py. Rasio (pct, score, utilization) berupa pecahan 4 desimal (1.0 = 100%)."
+ },
+ "days": {
+  "2026-11-02": {
+   "tracked_min": 1150,
+   "untracked_min": 290,
+   "productive_min": 450,
+   "wasted_min": 50,
+   "sleep_min": 390,
+   "utilization": 0.4286,
+   "tag_min": {
+    "Belajar": 30,
+    "Deep Work": 250,
+    "Hiburan": 40,
+    "Light Work": 170,
+    "Makan": 30,
+    "Mandi & Rapi": 20,
+    "Olahraga": 50,
+    "Perjalanan": 120,
+    "Scroll/Terbuang": 50,
+    "Tidur": 390
+   },
+   "category_min": {
+    "Istirahat": 390,
+    "Lainnya": 40,
+    "Perawatan & Rutin": 220,
+    "Produktif": 450,
+    "Terbuang": 50
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 250,
+      "pct": 1.0417,
+      "diff_min": 10,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 170,
+      "pct": 0.8095,
+      "diff_min": -40,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 30,
+      "pct": 0.25,
+      "diff_min": -90,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 120,
+      "pct": 1.0909,
+      "diff_min": 10,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 120,
+      "actual_matched_min": 40,
+      "pct": 0.3333,
+      "diff_min": -80,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 150,
+      "actual_matched_min": 40,
+      "pct": 0.2667,
+      "diff_min": -110,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 350,
+      "actual_matched_min": 220,
+      "pct": 0.6286,
+      "diff_min": -130,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 450,
+      "pct": 0.8824,
+      "diff_min": -60,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.3333,
+    "avg_start_lateness_min": 14.0,
+    "daily_score": 0.8824
+   }
+  },
+  "2026-11-03": {
+   "tracked_min": 1260,
+   "untracked_min": 180,
+   "productive_min": 470,
+   "wasted_min": 0,
+   "sleep_min": 430,
+   "utilization": 0.4653,
+   "tag_min": {
+    "Belajar": 20,
+    "Deep Work": 80,
+    "Hiburan": 110,
+    "Istirahat": 20,
+    "Kuliah": 370,
+    "Makan": 110,
+    "Mandi & Rapi": 20,
+    "Perjalanan": 100,
+    "Tidur": 430
+   },
+   "category_min": {
+    "Istirahat": 450,
+    "Lainnya": 110,
+    "Perawatan & Rutin": 230,
+    "Produktif": 470
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 120,
+      "actual_matched_min": 80,
+      "pct": 0.6667,
+      "diff_min": -40,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 90,
+      "actual_matched_min": 110,
+      "pct": 1.2222,
+      "diff_min": 20,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 20,
+      "pct": 0.6667,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Kuliah": {
+      "plan_min": 360,
+      "actual_matched_min": 370,
+      "pct": 1.0278,
+      "diff_min": 10,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 90,
+      "pct": 0.75,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 100,
+      "pct": 0.9091,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 430,
+      "pct": 0.9556,
+      "diff_min": -20,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 450,
+      "pct": 0.9375,
+      "diff_min": -30,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 90,
+      "actual_matched_min": 110,
+      "pct": 1.2222,
+      "diff_min": 20,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 210,
+      "pct": 0.7241,
+      "diff_min": -80,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 540,
+      "actual_matched_min": 470,
+      "pct": 0.8704,
+      "diff_min": -70,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 4,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.25,
+    "avg_start_lateness_min": 10.8,
+    "daily_score": 0.8704
+   }
+  },
+  "2026-11-04": {
+   "tracked_min": 1010,
+   "untracked_min": 430,
+   "productive_min": 430,
+   "wasted_min": 0,
+   "sleep_min": 330,
+   "utilization": 0.3874,
+   "tag_min": {
+    "Belajar": 40,
+    "Deep Work": 220,
+    "Light Work": 170,
+    "Makan": 120,
+    "Mandi & Rapi": 20,
+    "Olahraga": 30,
+    "Perjalanan": 80,
+    "Tidur": 330
+   },
+   "category_min": {
+    "Istirahat": 330,
+    "Perawatan & Rutin": 250,
+    "Produktif": 430
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 220,
+      "pct": 0.9167,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 170,
+      "pct": 0.8095,
+      "diff_min": -40,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 120,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 80,
+      "pct": 0.7273,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 330,
+      "pct": 0.7333,
+      "diff_min": -120,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 330,
+      "pct": 0.6875,
+      "diff_min": -150,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 60,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -60,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 350,
+      "actual_matched_min": 250,
+      "pct": 0.7143,
+      "diff_min": -100,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 430,
+      "pct": 0.8431,
+      "diff_min": -80,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 0,
+    "pct_blocks_success": 0.0,
+    "avg_start_lateness_min": 13.6,
+    "daily_score": 0.8431
+   }
+  },
+  "2026-11-05": {
+   "tracked_min": 1170,
+   "untracked_min": 270,
+   "productive_min": 430,
+   "wasted_min": 60,
+   "sleep_min": 420,
+   "utilization": 0.4216,
+   "tag_min": {
+    "Belajar": 50,
+    "Deep Work": 40,
+    "Hiburan": 70,
+    "Istirahat": 30,
+    "Kuliah": 340,
+    "Makan": 60,
+    "Mandi & Rapi": 50,
+    "Perjalanan": 50,
+    "Scroll/Terbuang": 60,
+    "Tidur": 420
+   },
+   "category_min": {
+    "Istirahat": 450,
+    "Lainnya": 70,
+    "Perawatan & Rutin": 160,
+    "Produktif": 430,
+    "Terbuang": 60
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 120,
+      "actual_matched_min": 40,
+      "pct": 0.3333,
+      "diff_min": -80,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 30,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Kuliah": {
+      "plan_min": 360,
+      "actual_matched_min": 340,
+      "pct": 0.9444,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 60,
+      "pct": 0.5,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 50,
+      "pct": 0.4545,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 420,
+      "pct": 0.9333,
+      "diff_min": -30,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 450,
+      "pct": 0.9375,
+      "diff_min": -30,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 160,
+      "pct": 0.5517,
+      "diff_min": -130,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 540,
+      "actual_matched_min": 430,
+      "pct": 0.7963,
+      "diff_min": -110,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 4,
+    "blocks_success": 0,
+    "pct_blocks_success": 0.0,
+    "avg_start_lateness_min": 16.2,
+    "daily_score": 0.7963
+   }
+  },
+  "2026-11-06": {
+   "tracked_min": 1180,
+   "untracked_min": 260,
+   "productive_min": 420,
+   "wasted_min": 80,
+   "sleep_min": 360,
+   "utilization": 0.3889,
+   "tag_min": {
+    "Belajar": 70,
+    "Deep Work": 140,
+    "Hiburan": 20,
+    "Istirahat": 30,
+    "Light Work": 210,
+    "Makan": 60,
+    "Mandi & Rapi": 30,
+    "Perjalanan": 100,
+    "Scroll/Terbuang": 80,
+    "Sosial": 80,
+    "Tidur": 360
+   },
+   "category_min": {
+    "Istirahat": 390,
+    "Lainnya": 100,
+    "Perawatan & Rutin": 190,
+    "Produktif": 420,
+    "Terbuang": 80
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 70,
+      "pct": 1.1667,
+      "diff_min": 10,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 140,
+      "pct": 0.5833,
+      "diff_min": -100,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 30,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 210,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 60,
+      "pct": 0.5,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 100,
+      "pct": 0.9091,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 60,
+      "actual_matched_min": 80,
+      "pct": 1.3333,
+      "diff_min": 20,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 360,
+      "pct": 0.8,
+      "diff_min": -90,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 390,
+      "pct": 0.8125,
+      "diff_min": -90,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 120,
+      "actual_matched_min": 100,
+      "pct": 0.8333,
+      "diff_min": -20,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 190,
+      "pct": 0.6552,
+      "diff_min": -100,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 420,
+      "pct": 0.8235,
+      "diff_min": -90,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 2,
+    "pct_blocks_success": 0.6667,
+    "avg_start_lateness_min": 5.0,
+    "daily_score": 0.8235
+   }
+  },
+  "2026-11-07": {
+   "tracked_min": 1210,
+   "untracked_min": 230,
+   "productive_min": 190,
+   "wasted_min": 50,
+   "sleep_min": 420,
+   "utilization": 0.1863,
+   "tag_min": {
+    "Belajar": 100,
+    "Deep Work": 90,
+    "Hiburan": 130,
+    "Istirahat": 40,
+    "Makan": 140,
+    "Mandi & Rapi": 30,
+    "Olahraga": 40,
+    "Scroll/Terbuang": 50,
+    "Sosial": 170,
+    "Tidur": 420
+   },
+   "category_min": {
+    "Istirahat": 460,
+    "Lainnya": 300,
+    "Perawatan & Rutin": 210,
+    "Produktif": 190,
+    "Terbuang": 50
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 120,
+      "actual_matched_min": 100,
+      "pct": 0.8333,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 180,
+      "actual_matched_min": 90,
+      "pct": 0.5,
+      "diff_min": -90,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 120,
+      "actual_matched_min": 130,
+      "pct": 1.0833,
+      "diff_min": 10,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 90,
+      "actual_matched_min": 40,
+      "pct": 0.4444,
+      "diff_min": -50,
+      "polarity": "neutral"
+     },
+     "Makan": {
+      "plan_min": 150,
+      "actual_matched_min": 140,
+      "pct": 0.9333,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 30,
+      "actual_matched_min": 30,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 180,
+      "actual_matched_min": 170,
+      "pct": 0.9444,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 510,
+      "actual_matched_min": 420,
+      "pct": 0.8235,
+      "diff_min": -90,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 600,
+      "actual_matched_min": 460,
+      "pct": 0.7667,
+      "diff_min": -140,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 300,
+      "actual_matched_min": 300,
+      "pct": 1.0,
+      "diff_min": 0,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 240,
+      "actual_matched_min": 210,
+      "pct": 0.875,
+      "diff_min": -30,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 300,
+      "actual_matched_min": 190,
+      "pct": 0.6333,
+      "diff_min": -110,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 2,
+    "blocks_success": 0,
+    "pct_blocks_success": 0.0,
+    "avg_start_lateness_min": 10.9,
+    "daily_score": 0.6333
+   }
+  },
+  "2026-11-08": {
+   "tracked_min": 1160,
+   "untracked_min": 280,
+   "productive_min": 120,
+   "wasted_min": 0,
+   "sleep_min": 450,
+   "utilization": 0.1212,
+   "tag_min": {
+    "Belajar": 40,
+    "Istirahat": 220,
+    "Light Work": 80,
+    "Makan": 140,
+    "Mandi & Rapi": 50,
+    "Olahraga": 70,
+    "Sosial": 110,
+    "Tidur": 450
+   },
+   "category_min": {
+    "Istirahat": 670,
+    "Lainnya": 110,
+    "Perawatan & Rutin": 260,
+    "Produktif": 120
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Istirahat": {
+      "plan_min": 300,
+      "actual_matched_min": 220,
+      "pct": 0.7333,
+      "diff_min": -80,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 120,
+      "actual_matched_min": 80,
+      "pct": 0.6667,
+      "diff_min": -40,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 150,
+      "actual_matched_min": 140,
+      "pct": 0.9333,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 30,
+      "actual_matched_min": 50,
+      "pct": 1.6667,
+      "diff_min": 20,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 120,
+      "actual_matched_min": 110,
+      "pct": 0.9167,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 540,
+      "actual_matched_min": 450,
+      "pct": 0.8333,
+      "diff_min": -90,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 840,
+      "actual_matched_min": 670,
+      "pct": 0.7976,
+      "diff_min": -170,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 120,
+      "actual_matched_min": 110,
+      "pct": 0.9167,
+      "diff_min": -10,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 270,
+      "actual_matched_min": 260,
+      "pct": 0.963,
+      "diff_min": -10,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 180,
+      "actual_matched_min": 120,
+      "pct": 0.6667,
+      "diff_min": -60,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 2,
+    "blocks_success": 0,
+    "pct_blocks_success": 0.0,
+    "avg_start_lateness_min": 22.5,
+    "daily_score": 0.6667
+   }
+  },
+  "2026-11-09": {
+   "tracked_min": 1190,
+   "untracked_min": 250,
+   "productive_min": 540,
+   "wasted_min": 0,
+   "sleep_min": 440,
+   "utilization": 0.54,
+   "tag_min": {
+    "Belajar": 80,
+    "Deep Work": 260,
+    "Hiburan": 40,
+    "Light Work": 200,
+    "Makan": 40,
+    "Mandi & Rapi": 30,
+    "Olahraga": 50,
+    "Perjalanan": 50,
+    "Tidur": 440
+   },
+   "category_min": {
+    "Istirahat": 440,
+    "Lainnya": 40,
+    "Perawatan & Rutin": 170,
+    "Produktif": 540
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 80,
+      "pct": 1.3333,
+      "diff_min": 20,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 260,
+      "pct": 1.0833,
+      "diff_min": 20,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 200,
+      "pct": 0.9524,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 40,
+      "pct": 0.3333,
+      "diff_min": -80,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 50,
+      "pct": 0.4545,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 440,
+      "pct": 0.9778,
+      "diff_min": -10,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 440,
+      "pct": 0.9167,
+      "diff_min": -40,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 350,
+      "actual_matched_min": 170,
+      "pct": 0.4857,
+      "diff_min": -180,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 540,
+      "pct": 1.0588,
+      "diff_min": 30,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 2,
+    "pct_blocks_success": 0.6667,
+    "avg_start_lateness_min": 9.1,
+    "daily_score": 1.0588
+   }
+  },
+  "2026-11-10": {
+   "tracked_min": 1300,
+   "untracked_min": 140,
+   "productive_min": 530,
+   "wasted_min": 0,
+   "sleep_min": 400,
+   "utilization": 0.5096,
+   "tag_min": {
+    "Belajar": 60,
+    "Deep Work": 110,
+    "Hiburan": 70,
+    "Istirahat": 40,
+    "Kuliah": 360,
+    "Makan": 120,
+    "Mandi & Rapi": 30,
+    "Perjalanan": 110,
+    "Tidur": 400
+   },
+   "category_min": {
+    "Istirahat": 440,
+    "Lainnya": 70,
+    "Perawatan & Rutin": 260,
+    "Produktif": 530
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 60,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 120,
+      "actual_matched_min": 110,
+      "pct": 0.9167,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 40,
+      "pct": 1.3333,
+      "diff_min": 10,
+      "polarity": "neutral"
+     },
+     "Kuliah": {
+      "plan_min": 360,
+      "actual_matched_min": 360,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 120,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 110,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 400,
+      "pct": 0.8889,
+      "diff_min": -50,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 440,
+      "pct": 0.9167,
+      "diff_min": -40,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 260,
+      "pct": 0.8966,
+      "diff_min": -30,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 540,
+      "actual_matched_min": 530,
+      "pct": 0.9815,
+      "diff_min": -10,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 4,
+    "blocks_success": 2,
+    "pct_blocks_success": 0.5,
+    "avg_start_lateness_min": 7.9,
+    "daily_score": 0.9815
+   }
+  },
+  "2026-11-11": {
+   "tracked_min": 1240,
+   "untracked_min": 200,
+   "productive_min": 460,
+   "wasted_min": 40,
+   "sleep_min": 450,
+   "utilization": 0.4646,
+   "tag_min": {
+    "Belajar": 30,
+    "Deep Work": 190,
+    "Hiburan": 20,
+    "Light Work": 240,
+    "Makan": 80,
+    "Mandi & Rapi": 40,
+    "Olahraga": 20,
+    "Perjalanan": 130,
+    "Scroll/Terbuang": 40,
+    "Tidur": 450
+   },
+   "category_min": {
+    "Istirahat": 450,
+    "Lainnya": 20,
+    "Perawatan & Rutin": 270,
+    "Produktif": 460,
+    "Terbuang": 40
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 190,
+      "pct": 0.7917,
+      "diff_min": -50,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 240,
+      "pct": 1.1429,
+      "diff_min": 30,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 80,
+      "pct": 0.6667,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 130,
+      "pct": 1.1818,
+      "diff_min": 20,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 450,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 450,
+      "pct": 0.9375,
+      "diff_min": -30,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 350,
+      "actual_matched_min": 270,
+      "pct": 0.7714,
+      "diff_min": -80,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 460,
+      "pct": 0.902,
+      "diff_min": -50,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.3333,
+    "avg_start_lateness_min": 5.8,
+    "daily_score": 0.902
+   }
+  },
+  "2026-11-12": {
+   "tracked_min": 1120,
+   "untracked_min": 320,
+   "productive_min": 440,
+   "wasted_min": 70,
+   "sleep_min": 370,
+   "utilization": 0.4112,
+   "tag_min": {
+    "Belajar": 20,
+    "Deep Work": 100,
+    "Hiburan": 70,
+    "Kuliah": 320,
+    "Makan": 30,
+    "Mandi & Rapi": 20,
+    "Perjalanan": 120,
+    "Scroll/Terbuang": 70,
+    "Tidur": 370
+   },
+   "category_min": {
+    "Istirahat": 370,
+    "Lainnya": 70,
+    "Perawatan & Rutin": 170,
+    "Produktif": 440,
+    "Terbuang": 70
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 120,
+      "actual_matched_min": 100,
+      "pct": 0.8333,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Kuliah": {
+      "plan_min": 360,
+      "actual_matched_min": 320,
+      "pct": 0.8889,
+      "diff_min": -40,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 30,
+      "pct": 0.25,
+      "diff_min": -90,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 120,
+      "pct": 1.0909,
+      "diff_min": 10,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 370,
+      "pct": 0.8222,
+      "diff_min": -80,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 370,
+      "pct": 0.7708,
+      "diff_min": -110,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 170,
+      "pct": 0.5862,
+      "diff_min": -120,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 540,
+      "actual_matched_min": 440,
+      "pct": 0.8148,
+      "diff_min": -100,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 4,
+    "blocks_success": 0,
+    "pct_blocks_success": 0.0,
+    "avg_start_lateness_min": 13.6,
+    "daily_score": 0.8148
+   }
+  },
+  "2026-11-13": {
+   "tracked_min": 1130,
+   "untracked_min": 310,
+   "productive_min": 430,
+   "wasted_min": 90,
+   "sleep_min": 350,
+   "utilization": 0.3945,
+   "tag_min": {
+    "Belajar": 70,
+    "Deep Work": 170,
+    "Hiburan": 20,
+    "Istirahat": 20,
+    "Light Work": 190,
+    "Makan": 90,
+    "Mandi & Rapi": 20,
+    "Perjalanan": 80,
+    "Scroll/Terbuang": 90,
+    "Sosial": 30,
+    "Tidur": 350
+   },
+   "category_min": {
+    "Istirahat": 370,
+    "Lainnya": 50,
+    "Perawatan & Rutin": 190,
+    "Produktif": 430,
+    "Terbuang": 90
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 70,
+      "pct": 1.1667,
+      "diff_min": 10,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 170,
+      "pct": 0.7083,
+      "diff_min": -70,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 190,
+      "pct": 0.9048,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 90,
+      "pct": 0.75,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 80,
+      "pct": 0.7273,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 350,
+      "pct": 0.7778,
+      "diff_min": -100,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 350,
+      "pct": 0.7292,
+      "diff_min": -130,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 120,
+      "actual_matched_min": 50,
+      "pct": 0.4167,
+      "diff_min": -70,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 190,
+      "pct": 0.6552,
+      "diff_min": -100,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 430,
+      "pct": 0.8431,
+      "diff_min": -80,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.3333,
+    "avg_start_lateness_min": 15.0,
+    "daily_score": 0.8431
+   }
+  },
+  "2026-11-14": {
+   "tracked_min": 1260,
+   "untracked_min": 180,
+   "productive_min": 250,
+   "wasted_min": 0,
+   "sleep_min": 430,
+   "utilization": 0.2475,
+   "tag_min": {
+    "Belajar": 100,
+    "Deep Work": 150,
+    "Hiburan": 120,
+    "Istirahat": 100,
+    "Makan": 120,
+    "Olahraga": 80,
+    "Sosial": 160,
+    "Tidur": 430
+   },
+   "category_min": {
+    "Istirahat": 530,
+    "Lainnya": 280,
+    "Perawatan & Rutin": 200,
+    "Produktif": 250
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 120,
+      "actual_matched_min": 100,
+      "pct": 0.8333,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 180,
+      "actual_matched_min": 150,
+      "pct": 0.8333,
+      "diff_min": -30,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 120,
+      "actual_matched_min": 120,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 90,
+      "actual_matched_min": 100,
+      "pct": 1.1111,
+      "diff_min": 10,
+      "polarity": "neutral"
+     },
+     "Makan": {
+      "plan_min": 150,
+      "actual_matched_min": 120,
+      "pct": 0.8,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 80,
+      "pct": 1.3333,
+      "diff_min": 20,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 180,
+      "actual_matched_min": 160,
+      "pct": 0.8889,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 510,
+      "actual_matched_min": 430,
+      "pct": 0.8431,
+      "diff_min": -80,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 600,
+      "actual_matched_min": 530,
+      "pct": 0.8833,
+      "diff_min": -70,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 300,
+      "actual_matched_min": 280,
+      "pct": 0.9333,
+      "diff_min": -20,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 240,
+      "actual_matched_min": 200,
+      "pct": 0.8333,
+      "diff_min": -40,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 300,
+      "actual_matched_min": 250,
+      "pct": 0.8333,
+      "diff_min": -50,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 2,
+    "blocks_success": 0,
+    "pct_blocks_success": 0.0,
+    "avg_start_lateness_min": 12.7,
+    "daily_score": 0.8333
+   }
+  },
+  "2026-11-15": {
+   "tracked_min": 990,
+   "untracked_min": 450,
+   "productive_min": 150,
+   "wasted_min": 50,
+   "sleep_min": 430,
+   "utilization": 0.1485,
+   "tag_min": {
+    "Belajar": 60,
+    "Istirahat": 70,
+    "Light Work": 90,
+    "Makan": 90,
+    "Mandi & Rapi": 40,
+    "Olahraga": 70,
+    "Scroll/Terbuang": 50,
+    "Sosial": 90,
+    "Tidur": 430
+   },
+   "category_min": {
+    "Istirahat": 500,
+    "Lainnya": 90,
+    "Perawatan & Rutin": 200,
+    "Produktif": 150,
+    "Terbuang": 50
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 60,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Istirahat": {
+      "plan_min": 300,
+      "actual_matched_min": 70,
+      "pct": 0.2333,
+      "diff_min": -230,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 120,
+      "actual_matched_min": 90,
+      "pct": 0.75,
+      "diff_min": -30,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 150,
+      "actual_matched_min": 90,
+      "pct": 0.6,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 30,
+      "actual_matched_min": 40,
+      "pct": 1.3333,
+      "diff_min": 10,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 120,
+      "actual_matched_min": 90,
+      "pct": 0.75,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 540,
+      "actual_matched_min": 430,
+      "pct": 0.7963,
+      "diff_min": -110,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 840,
+      "actual_matched_min": 500,
+      "pct": 0.5952,
+      "diff_min": -340,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 120,
+      "actual_matched_min": 90,
+      "pct": 0.75,
+      "diff_min": -30,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 270,
+      "actual_matched_min": 200,
+      "pct": 0.7407,
+      "diff_min": -70,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 180,
+      "actual_matched_min": 150,
+      "pct": 0.8333,
+      "diff_min": -30,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 2,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.5,
+    "avg_start_lateness_min": 14.0,
+    "daily_score": 0.8333
+   }
+  },
+  "2026-11-16": {
+   "tracked_min": 1200,
+   "untracked_min": 240,
+   "productive_min": 480,
+   "wasted_min": 10,
+   "sleep_min": 440,
+   "utilization": 0.48,
+   "tag_min": {
+    "Belajar": 50,
+    "Deep Work": 220,
+    "Hiburan": 30,
+    "Istirahat": 50,
+    "Light Work": 210,
+    "Makan": 40,
+    "Mandi & Rapi": 20,
+    "Olahraga": 50,
+    "Perjalanan": 80,
+    "Scroll/Terbuang": 10,
+    "Tidur": 440
+   },
+   "category_min": {
+    "Istirahat": 490,
+    "Lainnya": 30,
+    "Perawatan & Rutin": 190,
+    "Produktif": 480,
+    "Terbuang": 10
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 220,
+      "pct": 0.9167,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 50,
+      "pct": 1.6667,
+      "diff_min": 20,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 210,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 40,
+      "pct": 0.3333,
+      "diff_min": -80,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 80,
+      "pct": 0.7273,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 440,
+      "pct": 0.9778,
+      "diff_min": -10,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 490,
+      "pct": 1.0208,
+      "diff_min": 10,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 350,
+      "actual_matched_min": 190,
+      "pct": 0.5429,
+      "diff_min": -160,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 480,
+      "pct": 0.9412,
+      "diff_min": -30,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.3333,
+    "avg_start_lateness_min": 12.5,
+    "daily_score": 0.9412
+   }
+  },
+  "2026-11-17": {
+   "tracked_min": 1250,
+   "untracked_min": 190,
+   "productive_min": 490,
+   "wasted_min": 100,
+   "sleep_min": 360,
+   "utilization": 0.4537,
+   "tag_min": {
+    "Belajar": 20,
+    "Deep Work": 100,
+    "Hiburan": 90,
+    "Kuliah": 370,
+    "Makan": 50,
+    "Mandi & Rapi": 90,
+    "Perjalanan": 70,
+    "Scroll/Terbuang": 100,
+    "Tidur": 360
+   },
+   "category_min": {
+    "Istirahat": 360,
+    "Lainnya": 90,
+    "Perawatan & Rutin": 210,
+    "Produktif": 490,
+    "Terbuang": 100
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 120,
+      "actual_matched_min": 100,
+      "pct": 0.8333,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 90,
+      "actual_matched_min": 90,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Kuliah": {
+      "plan_min": 360,
+      "actual_matched_min": 370,
+      "pct": 1.0278,
+      "diff_min": 10,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 50,
+      "pct": 0.4167,
+      "diff_min": -70,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 90,
+      "pct": 1.5,
+      "diff_min": 30,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 70,
+      "pct": 0.6364,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 360,
+      "pct": 0.8,
+      "diff_min": -90,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 360,
+      "pct": 0.75,
+      "diff_min": -120,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 90,
+      "actual_matched_min": 90,
+      "pct": 1.0,
+      "diff_min": 0,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 210,
+      "pct": 0.7241,
+      "diff_min": -80,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 540,
+      "actual_matched_min": 490,
+      "pct": 0.9074,
+      "diff_min": -50,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 4,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.25,
+    "avg_start_lateness_min": 13.1,
+    "daily_score": 0.9074
+   }
+  },
+  "2026-11-18": {
+   "tracked_min": 1220,
+   "untracked_min": 220,
+   "productive_min": 460,
+   "wasted_min": 0,
+   "sleep_min": 460,
+   "utilization": 0.4694,
+   "tag_min": {
+    "Belajar": 50,
+    "Deep Work": 190,
+    "Light Work": 220,
+    "Makan": 100,
+    "Mandi & Rapi": 90,
+    "Olahraga": 40,
+    "Perjalanan": 70,
+    "Tidur": 460
+   },
+   "category_min": {
+    "Istirahat": 460,
+    "Perawatan & Rutin": 300,
+    "Produktif": 460
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 190,
+      "pct": 0.7917,
+      "diff_min": -50,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 220,
+      "pct": 1.0476,
+      "diff_min": 10,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 100,
+      "pct": 0.8333,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 90,
+      "pct": 1.5,
+      "diff_min": 30,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 70,
+      "pct": 0.6364,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 460,
+      "pct": 1.0222,
+      "diff_min": 10,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 460,
+      "pct": 0.9583,
+      "diff_min": -20,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 60,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -60,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 350,
+      "actual_matched_min": 300,
+      "pct": 0.8571,
+      "diff_min": -50,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 460,
+      "pct": 0.902,
+      "diff_min": -50,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.3333,
+    "avg_start_lateness_min": 8.3,
+    "daily_score": 0.902
+   }
+  },
+  "2026-11-19": {
+   "tracked_min": 1240,
+   "untracked_min": 200,
+   "productive_min": 490,
+   "wasted_min": 70,
+   "sleep_min": 330,
+   "utilization": 0.4414,
+   "tag_min": {
+    "Belajar": 50,
+    "Deep Work": 120,
+    "Hiburan": 70,
+    "Kuliah": 320,
+    "Makan": 160,
+    "Mandi & Rapi": 20,
+    "Perjalanan": 100,
+    "Scroll/Terbuang": 70,
+    "Tidur": 330
+   },
+   "category_min": {
+    "Istirahat": 330,
+    "Lainnya": 70,
+    "Perawatan & Rutin": 280,
+    "Produktif": 490,
+    "Terbuang": 70
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 120,
+      "actual_matched_min": 120,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Kuliah": {
+      "plan_min": 360,
+      "actual_matched_min": 320,
+      "pct": 0.8889,
+      "diff_min": -40,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 160,
+      "pct": 1.3333,
+      "diff_min": 40,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 100,
+      "pct": 0.9091,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 330,
+      "pct": 0.7333,
+      "diff_min": -120,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 330,
+      "pct": 0.6875,
+      "diff_min": -150,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 280,
+      "pct": 0.9655,
+      "diff_min": -10,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 540,
+      "actual_matched_min": 490,
+      "pct": 0.9074,
+      "diff_min": -50,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 4,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.25,
+    "avg_start_lateness_min": 13.8,
+    "daily_score": 0.9074
+   }
+  },
+  "2026-11-20": {
+   "tracked_min": 1220,
+   "untracked_min": 220,
+   "productive_min": 460,
+   "wasted_min": 70,
+   "sleep_min": 350,
+   "utilization": 0.422,
+   "tag_min": {
+    "Belajar": 50,
+    "Deep Work": 220,
+    "Hiburan": 60,
+    "Istirahat": 20,
+    "Light Work": 190,
+    "Makan": 110,
+    "Mandi & Rapi": 30,
+    "Perjalanan": 60,
+    "Scroll/Terbuang": 70,
+    "Sosial": 60,
+    "Tidur": 350
+   },
+   "category_min": {
+    "Istirahat": 370,
+    "Lainnya": 120,
+    "Perawatan & Rutin": 200,
+    "Produktif": 460,
+    "Terbuang": 70
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 220,
+      "pct": 0.9167,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 60,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 190,
+      "pct": 0.9048,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 110,
+      "pct": 0.9167,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 60,
+      "pct": 0.5455,
+      "diff_min": -50,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 60,
+      "actual_matched_min": 60,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 350,
+      "pct": 0.7778,
+      "diff_min": -100,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 350,
+      "pct": 0.7292,
+      "diff_min": -130,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 120,
+      "actual_matched_min": 120,
+      "pct": 1.0,
+      "diff_min": 0,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 200,
+      "pct": 0.6897,
+      "diff_min": -90,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 460,
+      "pct": 0.902,
+      "diff_min": -50,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 0,
+    "pct_blocks_success": 0.0,
+    "avg_start_lateness_min": 13.8,
+    "daily_score": 0.902
+   }
+  },
+  "2026-11-21": {
+   "tracked_min": 1190,
+   "untracked_min": 250,
+   "productive_min": 320,
+   "wasted_min": 0,
+   "sleep_min": 420,
+   "utilization": 0.3137,
+   "tag_min": {
+    "Belajar": 120,
+    "Deep Work": 200,
+    "Hiburan": 110,
+    "Istirahat": 90,
+    "Makan": 70,
+    "Olahraga": 20,
+    "Sosial": 160,
+    "Tidur": 420
+   },
+   "category_min": {
+    "Istirahat": 510,
+    "Lainnya": 270,
+    "Perawatan & Rutin": 90,
+    "Produktif": 320
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 120,
+      "actual_matched_min": 120,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 180,
+      "actual_matched_min": 200,
+      "pct": 1.1111,
+      "diff_min": 20,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 120,
+      "actual_matched_min": 110,
+      "pct": 0.9167,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 90,
+      "actual_matched_min": 90,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Makan": {
+      "plan_min": 150,
+      "actual_matched_min": 70,
+      "pct": 0.4667,
+      "diff_min": -80,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 180,
+      "actual_matched_min": 160,
+      "pct": 0.8889,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 510,
+      "actual_matched_min": 420,
+      "pct": 0.8235,
+      "diff_min": -90,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 600,
+      "actual_matched_min": 510,
+      "pct": 0.85,
+      "diff_min": -90,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 300,
+      "actual_matched_min": 270,
+      "pct": 0.9,
+      "diff_min": -30,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 240,
+      "actual_matched_min": 90,
+      "pct": 0.375,
+      "diff_min": -150,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 300,
+      "actual_matched_min": 320,
+      "pct": 1.0667,
+      "diff_min": 20,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 2,
+    "blocks_success": 2,
+    "pct_blocks_success": 1.0,
+    "avg_start_lateness_min": 7.5,
+    "daily_score": 1.0667
+   }
+  },
+  "2026-11-22": {
+   "tracked_min": 1260,
+   "untracked_min": 180,
+   "productive_min": 190,
+   "wasted_min": 60,
+   "sleep_min": 500,
+   "utilization": 0.2021,
+   "tag_min": {
+    "Belajar": 50,
+    "Istirahat": 240,
+    "Light Work": 140,
+    "Makan": 90,
+    "Olahraga": 70,
+    "Scroll/Terbuang": 60,
+    "Sosial": 110,
+    "Tidur": 500
+   },
+   "category_min": {
+    "Istirahat": 740,
+    "Lainnya": 110,
+    "Perawatan & Rutin": 160,
+    "Produktif": 190,
+    "Terbuang": 60
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Istirahat": {
+      "plan_min": 300,
+      "actual_matched_min": 240,
+      "pct": 0.8,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 120,
+      "actual_matched_min": 140,
+      "pct": 1.1667,
+      "diff_min": 20,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 150,
+      "actual_matched_min": 90,
+      "pct": 0.6,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 120,
+      "actual_matched_min": 110,
+      "pct": 0.9167,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 540,
+      "actual_matched_min": 500,
+      "pct": 0.9259,
+      "diff_min": -40,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 840,
+      "actual_matched_min": 740,
+      "pct": 0.881,
+      "diff_min": -100,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 120,
+      "actual_matched_min": 110,
+      "pct": 0.9167,
+      "diff_min": -10,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 270,
+      "actual_matched_min": 160,
+      "pct": 0.5926,
+      "diff_min": -110,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 180,
+      "actual_matched_min": 190,
+      "pct": 1.0556,
+      "diff_min": 10,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 2,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.5,
+    "avg_start_lateness_min": 10.0,
+    "daily_score": 1.0556
+   }
+  },
+  "2026-11-23": {
+   "tracked_min": 1200,
+   "untracked_min": 240,
+   "productive_min": 530,
+   "wasted_min": 50,
+   "sleep_min": 360,
+   "utilization": 0.4907,
+   "tag_min": {
+    "Belajar": 60,
+    "Deep Work": 270,
+    "Hiburan": 50,
+    "Istirahat": 20,
+    "Light Work": 200,
+    "Mandi & Rapi": 70,
+    "Olahraga": 30,
+    "Perjalanan": 90,
+    "Scroll/Terbuang": 50,
+    "Tidur": 360
+   },
+   "category_min": {
+    "Istirahat": 380,
+    "Lainnya": 50,
+    "Perawatan & Rutin": 190,
+    "Produktif": 530,
+    "Terbuang": 50
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 60,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 270,
+      "pct": 1.125,
+      "diff_min": 30,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 20,
+      "pct": 0.6667,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 200,
+      "pct": 0.9524,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -120,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 70,
+      "pct": 1.1667,
+      "diff_min": 10,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 90,
+      "pct": 0.8182,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 360,
+      "pct": 0.8,
+      "diff_min": -90,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 380,
+      "pct": 0.7917,
+      "diff_min": -100,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 350,
+      "actual_matched_min": 190,
+      "pct": 0.5429,
+      "diff_min": -160,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 530,
+      "pct": 1.0392,
+      "diff_min": 20,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 2,
+    "pct_blocks_success": 0.6667,
+    "avg_start_lateness_min": 10.8,
+    "daily_score": 1.0392
+   }
+  },
+  "2026-11-24": {
+   "tracked_min": 1120,
+   "untracked_min": 320,
+   "productive_min": 440,
+   "wasted_min": 120,
+   "sleep_min": 320,
+   "utilization": 0.3929,
+   "tag_min": {
+    "Belajar": 40,
+    "Deep Work": 90,
+    "Hiburan": 100,
+    "Kuliah": 310,
+    "Makan": 60,
+    "Mandi & Rapi": 20,
+    "Perjalanan": 60,
+    "Scroll/Terbuang": 120,
+    "Tidur": 320
+   },
+   "category_min": {
+    "Istirahat": 320,
+    "Lainnya": 100,
+    "Perawatan & Rutin": 140,
+    "Produktif": 440,
+    "Terbuang": 120
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 120,
+      "actual_matched_min": 90,
+      "pct": 0.75,
+      "diff_min": -30,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 90,
+      "actual_matched_min": 100,
+      "pct": 1.1111,
+      "diff_min": 10,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Kuliah": {
+      "plan_min": 360,
+      "actual_matched_min": 310,
+      "pct": 0.8611,
+      "diff_min": -50,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 60,
+      "pct": 0.5,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 60,
+      "pct": 0.5455,
+      "diff_min": -50,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 320,
+      "pct": 0.7111,
+      "diff_min": -130,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 320,
+      "pct": 0.6667,
+      "diff_min": -160,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 90,
+      "actual_matched_min": 100,
+      "pct": 1.1111,
+      "diff_min": 10,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 140,
+      "pct": 0.4828,
+      "diff_min": -150,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 540,
+      "actual_matched_min": 440,
+      "pct": 0.8148,
+      "diff_min": -100,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 4,
+    "blocks_success": 0,
+    "pct_blocks_success": 0.0,
+    "avg_start_lateness_min": 14.5,
+    "daily_score": 0.8148
+   }
+  },
+  "2026-11-25": {
+   "tracked_min": 1120,
+   "untracked_min": 320,
+   "productive_min": 430,
+   "wasted_min": 40,
+   "sleep_min": 410,
+   "utilization": 0.4175,
+   "tag_min": {
+    "Belajar": 20,
+    "Deep Work": 210,
+    "Istirahat": 30,
+    "Light Work": 200,
+    "Makan": 30,
+    "Mandi & Rapi": 70,
+    "Olahraga": 30,
+    "Perjalanan": 80,
+    "Scroll/Terbuang": 40,
+    "Tidur": 410
+   },
+   "category_min": {
+    "Istirahat": 440,
+    "Perawatan & Rutin": 210,
+    "Produktif": 430,
+    "Terbuang": 40
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 210,
+      "pct": 0.875,
+      "diff_min": -30,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 30,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 200,
+      "pct": 0.9524,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 30,
+      "pct": 0.25,
+      "diff_min": -90,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 70,
+      "pct": 1.1667,
+      "diff_min": 10,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 80,
+      "pct": 0.7273,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 410,
+      "pct": 0.9111,
+      "diff_min": -40,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 440,
+      "pct": 0.9167,
+      "diff_min": -40,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 60,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -60,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 350,
+      "actual_matched_min": 210,
+      "pct": 0.6,
+      "diff_min": -140,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 430,
+      "pct": 0.8431,
+      "diff_min": -80,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 0,
+    "pct_blocks_success": 0.0,
+    "avg_start_lateness_min": 16.7,
+    "daily_score": 0.8431
+   }
+  },
+  "2026-11-26": {
+   "tracked_min": 1210,
+   "untracked_min": 230,
+   "productive_min": 480,
+   "wasted_min": 0,
+   "sleep_min": 480,
+   "utilization": 0.5,
+   "tag_min": {
+    "Belajar": 20,
+    "Deep Work": 100,
+    "Hiburan": 70,
+    "Kuliah": 360,
+    "Makan": 110,
+    "Perjalanan": 70,
+    "Tidur": 480
+   },
+   "category_min": {
+    "Istirahat": 480,
+    "Lainnya": 70,
+    "Perawatan & Rutin": 180,
+    "Produktif": 480
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 20,
+      "pct": 0.3333,
+      "diff_min": -40,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 120,
+      "actual_matched_min": 100,
+      "pct": 0.8333,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Kuliah": {
+      "plan_min": 360,
+      "actual_matched_min": 360,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 110,
+      "pct": 0.9167,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 70,
+      "pct": 0.6364,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 480,
+      "pct": 1.0667,
+      "diff_min": 30,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 480,
+      "pct": 1.0,
+      "diff_min": 0,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 180,
+      "pct": 0.6207,
+      "diff_min": -110,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 540,
+      "actual_matched_min": 480,
+      "pct": 0.8889,
+      "diff_min": -60,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 4,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.25,
+    "avg_start_lateness_min": 9.1,
+    "daily_score": 0.8889
+   }
+  },
+  "2026-11-27": {
+   "tracked_min": 1210,
+   "untracked_min": 230,
+   "productive_min": 490,
+   "wasted_min": 0,
+   "sleep_min": 320,
+   "utilization": 0.4375,
+   "tag_min": {
+    "Belajar": 50,
+    "Deep Work": 240,
+    "Hiburan": 40,
+    "Istirahat": 30,
+    "Light Work": 200,
+    "Makan": 120,
+    "Mandi & Rapi": 50,
+    "Perjalanan": 120,
+    "Sosial": 40,
+    "Tidur": 320
+   },
+   "category_min": {
+    "Istirahat": 350,
+    "Lainnya": 80,
+    "Perawatan & Rutin": 290,
+    "Produktif": 490
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 240,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 30,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 200,
+      "pct": 0.9524,
+      "diff_min": -10,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 120,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 50,
+      "pct": 0.8333,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 120,
+      "pct": 1.0909,
+      "diff_min": 10,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 320,
+      "pct": 0.7111,
+      "diff_min": -130,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 350,
+      "pct": 0.7292,
+      "diff_min": -130,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 120,
+      "actual_matched_min": 80,
+      "pct": 0.6667,
+      "diff_min": -40,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 290,
+      "pct": 1.0,
+      "diff_min": 0,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 490,
+      "pct": 0.9608,
+      "diff_min": -20,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.3333,
+    "avg_start_lateness_min": 7.9,
+    "daily_score": 0.9608
+   }
+  },
+  "2026-11-28": {
+   "tracked_min": 1220,
+   "untracked_min": 220,
+   "productive_min": 190,
+   "wasted_min": 70,
+   "sleep_min": 450,
+   "utilization": 0.1919,
+   "tag_min": {
+    "Belajar": 90,
+    "Deep Work": 100,
+    "Hiburan": 100,
+    "Istirahat": 70,
+    "Makan": 170,
+    "Olahraga": 30,
+    "Scroll/Terbuang": 70,
+    "Sosial": 140,
+    "Tidur": 450
+   },
+   "category_min": {
+    "Istirahat": 520,
+    "Lainnya": 240,
+    "Perawatan & Rutin": 200,
+    "Produktif": 190,
+    "Terbuang": 70
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 120,
+      "actual_matched_min": 90,
+      "pct": 0.75,
+      "diff_min": -30,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 180,
+      "actual_matched_min": 100,
+      "pct": 0.5556,
+      "diff_min": -80,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 120,
+      "actual_matched_min": 100,
+      "pct": 0.8333,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 90,
+      "actual_matched_min": 70,
+      "pct": 0.7778,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Makan": {
+      "plan_min": 150,
+      "actual_matched_min": 170,
+      "pct": 1.1333,
+      "diff_min": 20,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 180,
+      "actual_matched_min": 140,
+      "pct": 0.7778,
+      "diff_min": -40,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 510,
+      "actual_matched_min": 450,
+      "pct": 0.8824,
+      "diff_min": -60,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 600,
+      "actual_matched_min": 520,
+      "pct": 0.8667,
+      "diff_min": -80,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 300,
+      "actual_matched_min": 240,
+      "pct": 0.8,
+      "diff_min": -60,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 240,
+      "actual_matched_min": 200,
+      "pct": 0.8333,
+      "diff_min": -40,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 300,
+      "actual_matched_min": 190,
+      "pct": 0.6333,
+      "diff_min": -110,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 2,
+    "blocks_success": 0,
+    "pct_blocks_success": 0.0,
+    "avg_start_lateness_min": 21.1,
+    "daily_score": 0.6333
+   }
+  },
+  "2026-11-29": {
+   "tracked_min": 950,
+   "untracked_min": 490,
+   "productive_min": 160,
+   "wasted_min": 0,
+   "sleep_min": 490,
+   "utilization": 0.1684,
+   "tag_min": {
+    "Belajar": 60,
+    "Istirahat": 10,
+    "Light Work": 100,
+    "Makan": 100,
+    "Mandi & Rapi": 30,
+    "Olahraga": 90,
+    "Sosial": 70,
+    "Tidur": 490
+   },
+   "category_min": {
+    "Istirahat": 500,
+    "Lainnya": 70,
+    "Perawatan & Rutin": 220,
+    "Produktif": 160
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 60,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Istirahat": {
+      "plan_min": 300,
+      "actual_matched_min": 10,
+      "pct": 0.0333,
+      "diff_min": -290,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 120,
+      "actual_matched_min": 100,
+      "pct": 0.8333,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 150,
+      "actual_matched_min": 100,
+      "pct": 0.6667,
+      "diff_min": -50,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 30,
+      "actual_matched_min": 30,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 90,
+      "actual_matched_min": 90,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Sosial": {
+      "plan_min": 120,
+      "actual_matched_min": 70,
+      "pct": 0.5833,
+      "diff_min": -50,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 540,
+      "actual_matched_min": 490,
+      "pct": 0.9074,
+      "diff_min": -50,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 840,
+      "actual_matched_min": 500,
+      "pct": 0.5952,
+      "diff_min": -340,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 120,
+      "actual_matched_min": 70,
+      "pct": 0.5833,
+      "diff_min": -50,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 270,
+      "actual_matched_min": 220,
+      "pct": 0.8148,
+      "diff_min": -50,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 180,
+      "actual_matched_min": 160,
+      "pct": 0.8889,
+      "diff_min": -20,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 2,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.5,
+    "avg_start_lateness_min": 10.0,
+    "daily_score": 0.8889
+   }
+  },
+  "2026-11-30": {
+   "tracked_min": 1190,
+   "untracked_min": 250,
+   "productive_min": 470,
+   "wasted_min": 0,
+   "sleep_min": 520,
+   "utilization": 0.5109,
+   "tag_min": {
+    "Belajar": 40,
+    "Deep Work": 240,
+    "Hiburan": 30,
+    "Light Work": 190,
+    "Makan": 110,
+    "Olahraga": 40,
+    "Perjalanan": 20,
+    "Tidur": 520
+   },
+   "category_min": {
+    "Istirahat": 520,
+    "Lainnya": 30,
+    "Perawatan & Rutin": 170,
+    "Produktif": 470
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 240,
+      "actual_matched_min": 240,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Light Work": {
+      "plan_min": 210,
+      "actual_matched_min": 190,
+      "pct": 0.9048,
+      "diff_min": -20,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 110,
+      "pct": 0.9167,
+      "diff_min": -10,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 0,
+      "pct": 0.0,
+      "diff_min": -60,
+      "polarity": "neutral"
+     },
+     "Olahraga": {
+      "plan_min": 60,
+      "actual_matched_min": 40,
+      "pct": 0.6667,
+      "diff_min": -20,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 20,
+      "pct": 0.1818,
+      "diff_min": -90,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 520,
+      "pct": 1.1556,
+      "diff_min": 70,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 520,
+      "pct": 1.0833,
+      "diff_min": 40,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 350,
+      "actual_matched_min": 170,
+      "pct": 0.4857,
+      "diff_min": -180,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 510,
+      "actual_matched_min": 470,
+      "pct": 0.9216,
+      "diff_min": -40,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 3,
+    "blocks_success": 1,
+    "pct_blocks_success": 0.3333,
+    "avg_start_lateness_min": 5.0,
+    "daily_score": 0.9216
+   }
+  },
+  "2026-12-01": {
+   "tracked_min": 1150,
+   "untracked_min": 290,
+   "productive_min": 520,
+   "wasted_min": 80,
+   "sleep_min": 310,
+   "utilization": 0.4602,
+   "tag_min": {
+    "Belajar": 30,
+    "Deep Work": 130,
+    "Hiburan": 90,
+    "Istirahat": 30,
+    "Kuliah": 360,
+    "Makan": 70,
+    "Mandi & Rapi": 30,
+    "Perjalanan": 20,
+    "Scroll/Terbuang": 80,
+    "Tidur": 310
+   },
+   "category_min": {
+    "Istirahat": 340,
+    "Lainnya": 90,
+    "Perawatan & Rutin": 120,
+    "Produktif": 520,
+    "Terbuang": 80
+   },
+   "plan_vs_actual": {
+    "per_tag": {
+     "Belajar": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "good"
+     },
+     "Deep Work": {
+      "plan_min": 120,
+      "actual_matched_min": 130,
+      "pct": 1.0833,
+      "diff_min": 10,
+      "polarity": "good"
+     },
+     "Hiburan": {
+      "plan_min": 90,
+      "actual_matched_min": 90,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Istirahat": {
+      "plan_min": 30,
+      "actual_matched_min": 30,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "neutral"
+     },
+     "Kuliah": {
+      "plan_min": 360,
+      "actual_matched_min": 360,
+      "pct": 1.0,
+      "diff_min": 0,
+      "polarity": "good"
+     },
+     "Makan": {
+      "plan_min": 120,
+      "actual_matched_min": 70,
+      "pct": 0.5833,
+      "diff_min": -50,
+      "polarity": "neutral"
+     },
+     "Mandi & Rapi": {
+      "plan_min": 60,
+      "actual_matched_min": 30,
+      "pct": 0.5,
+      "diff_min": -30,
+      "polarity": "neutral"
+     },
+     "Perjalanan": {
+      "plan_min": 110,
+      "actual_matched_min": 20,
+      "pct": 0.1818,
+      "diff_min": -90,
+      "polarity": "neutral"
+     },
+     "Tidur": {
+      "plan_min": 450,
+      "actual_matched_min": 310,
+      "pct": 0.6889,
+      "diff_min": -140,
+      "polarity": "neutral"
+     }
+    },
+    "per_category": {
+     "Istirahat": {
+      "plan_min": 480,
+      "actual_matched_min": 340,
+      "pct": 0.7083,
+      "diff_min": -140,
+      "kind": "rest"
+     },
+     "Lainnya": {
+      "plan_min": 90,
+      "actual_matched_min": 90,
+      "pct": 1.0,
+      "diff_min": 0,
+      "kind": "neutral"
+     },
+     "Perawatan & Rutin": {
+      "plan_min": 290,
+      "actual_matched_min": 120,
+      "pct": 0.4138,
+      "diff_min": -170,
+      "kind": "maintenance"
+     },
+     "Produktif": {
+      "plan_min": 540,
+      "actual_matched_min": 520,
+      "pct": 0.963,
+      "diff_min": -20,
+      "kind": "productive"
+     }
+    },
+    "blocks_with_status": 4,
+    "blocks_success": 2,
+    "pct_blocks_success": 0.5,
+    "avg_start_lateness_min": 7.3,
+    "daily_score": 0.963
+   }
+  }
+ },
+ "weeks": {
+  "2026-11-02": {
+   "days": 7,
+   "complete": true,
+   "time": {
+    "tracked_min": 8140,
+    "untracked_min": 1940,
+    "productive_min": 2510,
+    "wasted_min": 240,
+    "sleep_min": 2800
+   },
+   "pva_per_category": {
+    "Istirahat": {
+     "avg_pct": 0.7437,
+     "days_counted": 7
+    },
+    "Lainnya": {
+     "avg_pct": 0.7738,
+     "days_counted": 7
+    },
+    "Perawatan & Rutin": {
+     "avg_pct": 0.7303,
+     "days_counted": 7
+    },
+    "Produktif": {
+     "avg_pct": 0.788,
+     "days_counted": 7
+    }
+   },
+   "pva_per_tag": {
+    "Belajar": {
+     "avg_pct": 0.7143,
+     "days_counted": 7
+    },
+    "Deep Work": {
+     "avg_pct": 0.6736,
+     "days_counted": 6
+    },
+    "Hiburan": {
+     "avg_pct": 0.6805,
+     "days_counted": 6
+    },
+    "Istirahat": {
+     "avg_pct": 0.5492,
+     "days_counted": 7
+    },
+    "Kuliah": {
+     "avg_pct": 0.9861,
+     "days_counted": 2
+    },
+    "Light Work": {
+     "avg_pct": 0.8214,
+     "days_counted": 4
+    },
+    "Makan": {
+     "avg_pct": 0.6952,
+     "days_counted": 7
+    },
+    "Mandi & Rapi": {
+     "avg_pct": 0.7143,
+     "days_counted": 7
+    },
+    "Olahraga": {
+     "avg_pct": 0.6945,
+     "days_counted": 4
+    },
+    "Perjalanan": {
+     "avg_pct": 0.8182,
+     "days_counted": 5
+    },
+    "Sosial": {
+     "avg_pct": 1.0648,
+     "days_counted": 3
+    },
+    "Tidur": {
+     "avg_pct": 0.7732,
+     "days_counted": 7
+    }
+   }
+  },
+  "2026-11-09": {
+   "days": 7,
+   "complete": true,
+   "time": {
+    "tracked_min": 8230,
+    "untracked_min": 1850,
+    "productive_min": 2800,
+    "wasted_min": 250,
+    "sleep_min": 2870
+   },
+   "pva_per_category": {
+    "Istirahat": {
+     "avg_pct": 0.8213,
+     "days_counted": 7
+    },
+    "Lainnya": {
+     "avg_pct": 0.6651,
+     "days_counted": 7
+    },
+    "Perawatan & Rutin": {
+     "avg_pct": 0.7099,
+     "days_counted": 7
+    },
+    "Produktif": {
+     "avg_pct": 0.8953,
+     "days_counted": 7
+    }
+   },
+   "pva_per_tag": {
+    "Belajar": {
+     "avg_pct": 0.8809,
+     "days_counted": 7
+    },
+    "Deep Work": {
+     "avg_pct": 0.8611,
+     "days_counted": 6
+    },
+    "Hiburan": {
+     "avg_pct": 0.6482,
+     "days_counted": 6
+    },
+    "Istirahat": {
+     "avg_pct": 0.3825,
+     "days_counted": 7
+    },
+    "Kuliah": {
+     "avg_pct": 0.9445,
+     "days_counted": 2
+    },
+    "Light Work": {
+     "avg_pct": 0.9375,
+     "days_counted": 4
+    },
+    "Makan": {
+     "avg_pct": 0.6286,
+     "days_counted": 7
+    },
+    "Mandi & Rapi": {
+     "avg_pct": 0.5238,
+     "days_counted": 7
+    },
+    "Olahraga": {
+     "avg_pct": 0.8194,
+     "days_counted": 4
+    },
+    "Perjalanan": {
+     "avg_pct": 0.8909,
+     "days_counted": 5
+    },
+    "Sosial": {
+     "avg_pct": 0.713,
+     "days_counted": 3
+    },
+    "Tidur": {
+     "avg_pct": 0.8723,
+     "days_counted": 7
+    }
+   }
+  },
+  "2026-11-16": {
+   "days": 7,
+   "complete": true,
+   "time": {
+    "tracked_min": 8580,
+    "untracked_min": 1500,
+    "productive_min": 2890,
+    "wasted_min": 310,
+    "sleep_min": 2860
+   },
+   "pva_per_category": {
+    "Istirahat": {
+     "avg_pct": 0.8395,
+     "days_counted": 7
+    },
+    "Lainnya": {
+     "avg_pct": 0.7278,
+     "days_counted": 7
+    },
+    "Perawatan & Rutin": {
+     "avg_pct": 0.6781,
+     "days_counted": 7
+    },
+    "Produktif": {
+     "avg_pct": 0.9546,
+     "days_counted": 7
+    }
+   },
+   "pva_per_tag": {
+    "Belajar": {
+     "avg_pct": 0.7857,
+     "days_counted": 7
+    },
+    "Deep Work": {
+     "avg_pct": 0.9282,
+     "days_counted": 6
+    },
+    "Hiburan": {
+     "avg_pct": 0.6991,
+     "days_counted": 6
+    },
+    "Istirahat": {
+     "avg_pct": 0.4952,
+     "days_counted": 7
+    },
+    "Kuliah": {
+     "avg_pct": 0.9584,
+     "days_counted": 2
+    },
+    "Light Work": {
+     "avg_pct": 1.0298,
+     "days_counted": 4
+    },
+    "Makan": {
+     "avg_pct": 0.7,
+     "days_counted": 7
+    },
+    "Mandi & Rapi": {
+     "avg_pct": 0.5952,
+     "days_counted": 7
+    },
+    "Olahraga": {
+     "avg_pct": 0.6528,
+     "days_counted": 4
+    },
+    "Perjalanan": {
+     "avg_pct": 0.6909,
+     "days_counted": 5
+    },
+    "Sosial": {
+     "avg_pct": 0.9352,
+     "days_counted": 3
+    },
+    "Tidur": {
+     "avg_pct": 0.8658,
+     "days_counted": 7
+    }
+   }
+  },
+  "2026-11-23": {
+   "days": 7,
+   "complete": true,
+   "time": {
+    "tracked_min": 8030,
+    "untracked_min": 2050,
+    "productive_min": 2720,
+    "wasted_min": 280,
+    "sleep_min": 2830
+   },
+   "pva_per_category": {
+    "Istirahat": {
+     "avg_pct": 0.7952,
+     "days_counted": 7
+    },
+    "Lainnya": {
+     "avg_pct": 0.6817,
+     "days_counted": 7
+    },
+    "Perawatan & Rutin": {
+     "avg_pct": 0.6992,
+     "days_counted": 7
+    },
+    "Produktif": {
+     "avg_pct": 0.867,
+     "days_counted": 7
+    }
+   },
+   "pva_per_tag": {
+    "Belajar": {
+     "avg_pct": 0.7024,
+     "days_counted": 7
+    },
+    "Deep Work": {
+     "avg_pct": 0.8565,
+     "days_counted": 6
+    },
+    "Hiburan": {
+     "avg_pct": 0.7037,
+     "days_counted": 6
+    },
+    "Istirahat": {
+     "avg_pct": 0.4968,
+     "days_counted": 7
+    },
+    "Kuliah": {
+     "avg_pct": 0.9305,
+     "days_counted": 2
+    },
+    "Light Work": {
+     "avg_pct": 0.9226,
+     "days_counted": 4
+    },
+    "Makan": {
+     "avg_pct": 0.6381,
+     "days_counted": 7
+    },
+    "Mandi & Rapi": {
+     "avg_pct": 0.6429,
+     "days_counted": 7
+    },
+    "Olahraga": {
+     "avg_pct": 0.625,
+     "days_counted": 4
+    },
+    "Perjalanan": {
+     "avg_pct": 0.7637,
+     "days_counted": 5
+    },
+    "Sosial": {
+     "avg_pct": 0.6759,
+     "days_counted": 3
+    },
+    "Tidur": {
+     "avg_pct": 0.8557,
+     "days_counted": 7
+    }
+   }
+  },
+  "2026-11-30": {
+   "days": 2,
+   "complete": false,
+   "time": {
+    "tracked_min": 2340,
+    "untracked_min": 540,
+    "productive_min": 990,
+    "wasted_min": 80,
+    "sleep_min": 830
+   },
+   "pva_per_category": {
+    "Istirahat": {
+     "avg_pct": 0.8958,
+     "days_counted": 2
+    },
+    "Lainnya": {
+     "avg_pct": 0.75,
+     "days_counted": 2
+    },
+    "Perawatan & Rutin": {
+     "avg_pct": 0.4497,
+     "days_counted": 2
+    },
+    "Produktif": {
+     "avg_pct": 0.9423,
+     "days_counted": 2
+    }
+   },
+   "pva_per_tag": {
+    "Belajar": {
+     "avg_pct": 0.5834,
+     "days_counted": 2
+    },
+    "Deep Work": {
+     "avg_pct": 1.0416,
+     "days_counted": 2
+    },
+    "Hiburan": {
+     "avg_pct": 0.75,
+     "days_counted": 2
+    },
+    "Istirahat": {
+     "avg_pct": 0.5,
+     "days_counted": 2
+    },
+    "Kuliah": {
+     "avg_pct": 1.0,
+     "days_counted": 1
+    },
+    "Light Work": {
+     "avg_pct": 0.9048,
+     "days_counted": 1
+    },
+    "Makan": {
+     "avg_pct": 0.75,
+     "days_counted": 2
+    },
+    "Mandi & Rapi": {
+     "avg_pct": 0.25,
+     "days_counted": 2
+    },
+    "Olahraga": {
+     "avg_pct": 0.6667,
+     "days_counted": 1
+    },
+    "Perjalanan": {
+     "avg_pct": 0.1818,
+     "days_counted": 2
+    },
+    "Tidur": {
+     "avg_pct": 0.9223,
+     "days_counted": 2
+    }
+   }
+  }
+ },
+ "months": {
+  "2026-11": {
+   "days": 29,
+   "time": {
+    "tracked_min": 34170,
+    "untracked_min": 7590,
+    "productive_min": 11390,
+    "wasted_min": 1080,
+    "sleep_min": 11880
+   },
+   "pva_per_category": {
+    "Istirahat": {
+     "avg_pct": 0.8097,
+     "days_counted": 29
+    },
+    "Lainnya": {
+     "avg_pct": 0.7048,
+     "days_counted": 29
+    },
+    "Perawatan & Rutin": {
+     "avg_pct": 0.6968,
+     "days_counted": 29
+    },
+    "Produktif": {
+     "avg_pct": 0.8778,
+     "days_counted": 29
+    }
+   },
+   "pva_per_tag": {
+    "Belajar": {
+     "avg_pct": 0.7672,
+     "days_counted": 29
+    },
+    "Deep Work": {
+     "avg_pct": 0.8367,
+     "days_counted": 25
+    },
+    "Hiburan": {
+     "avg_pct": 0.6756,
+     "days_counted": 25
+    },
+    "Istirahat": {
+     "avg_pct": 0.4644,
+     "days_counted": 29
+    },
+    "Kuliah": {
+     "avg_pct": 0.9549,
+     "days_counted": 8
+    },
+    "Light Work": {
+     "avg_pct": 0.9265,
+     "days_counted": 17
+    },
+    "Makan": {
+     "avg_pct": 0.6741,
+     "days_counted": 29
+    },
+    "Mandi & Rapi": {
+     "avg_pct": 0.5977,
+     "days_counted": 29
+    },
+    "Olahraga": {
+     "avg_pct": 0.6961,
+     "days_counted": 17
+    },
+    "Perjalanan": {
+     "avg_pct": 0.7619,
+     "days_counted": 21
+    },
+    "Sosial": {
+     "avg_pct": 0.8472,
+     "days_counted": 12
+    },
+    "Tidur": {
+     "avg_pct": 0.8526,
+     "days_counted": 29
+    }
+   }
+  },
+  "2026-12": {
+   "days": 1,
+   "time": {
+    "tracked_min": 1150,
+    "untracked_min": 290,
+    "productive_min": 520,
+    "wasted_min": 80,
+    "sleep_min": 310
+   },
+   "pva_per_category": {
+    "Istirahat": {
+     "avg_pct": 0.7083,
+     "days_counted": 1
+    },
+    "Lainnya": {
+     "avg_pct": 1.0,
+     "days_counted": 1
+    },
+    "Perawatan & Rutin": {
+     "avg_pct": 0.4138,
+     "days_counted": 1
+    },
+    "Produktif": {
+     "avg_pct": 0.963,
+     "days_counted": 1
+    }
+   },
+   "pva_per_tag": {
+    "Belajar": {
+     "avg_pct": 0.5,
+     "days_counted": 1
+    },
+    "Deep Work": {
+     "avg_pct": 1.0833,
+     "days_counted": 1
+    },
+    "Hiburan": {
+     "avg_pct": 1.0,
+     "days_counted": 1
+    },
+    "Istirahat": {
+     "avg_pct": 1.0,
+     "days_counted": 1
+    },
+    "Kuliah": {
+     "avg_pct": 1.0,
+     "days_counted": 1
+    },
+    "Makan": {
+     "avg_pct": 0.5833,
+     "days_counted": 1
+    },
+    "Mandi & Rapi": {
+     "avg_pct": 0.5,
+     "days_counted": 1
+    },
+    "Perjalanan": {
+     "avg_pct": 0.1818,
+     "days_counted": 1
+    },
+    "Tidur": {
+     "avg_pct": 0.6889,
+     "days_counted": 1
+    }
+   }
+  }
+ },
+ "time_rules": [
+  {
+   "rule_id": "rule_0001",
+   "subject": "Deep Work",
+   "rule": "at_least",
+   "target_min": 240,
+   "period": "day",
+   "results": {
+    "2026-11-02": {
+     "minutes": 250,
+     "met": true
+    },
+    "2026-11-03": {
+     "minutes": 80,
+     "met": false
+    },
+    "2026-11-04": {
+     "minutes": 220,
+     "met": false
+    },
+    "2026-11-05": {
+     "minutes": 40,
+     "met": false
+    },
+    "2026-11-06": {
+     "minutes": 140,
+     "met": false
+    },
+    "2026-11-07": {
+     "minutes": 90,
+     "met": false
+    },
+    "2026-11-08": {
+     "minutes": 0,
+     "met": false
+    },
+    "2026-11-09": {
+     "minutes": 260,
+     "met": true
+    },
+    "2026-11-10": {
+     "minutes": 110,
+     "met": false
+    },
+    "2026-11-11": {
+     "minutes": 190,
+     "met": false
+    },
+    "2026-11-12": {
+     "minutes": 100,
+     "met": false
+    },
+    "2026-11-13": {
+     "minutes": 170,
+     "met": false
+    },
+    "2026-11-14": {
+     "minutes": 150,
+     "met": false
+    },
+    "2026-11-15": {
+     "minutes": 0,
+     "met": false
+    },
+    "2026-11-16": {
+     "minutes": 220,
+     "met": false
+    },
+    "2026-11-17": {
+     "minutes": 100,
+     "met": false
+    },
+    "2026-11-18": {
+     "minutes": 190,
+     "met": false
+    },
+    "2026-11-19": {
+     "minutes": 120,
+     "met": false
+    },
+    "2026-11-20": {
+     "minutes": 220,
+     "met": false
+    },
+    "2026-11-21": {
+     "minutes": 200,
+     "met": false
+    },
+    "2026-11-22": {
+     "minutes": 0,
+     "met": false
+    },
+    "2026-11-23": {
+     "minutes": 270,
+     "met": true
+    },
+    "2026-11-24": {
+     "minutes": 90,
+     "met": false
+    },
+    "2026-11-25": {
+     "minutes": 210,
+     "met": false
+    },
+    "2026-11-26": {
+     "minutes": 100,
+     "met": false
+    },
+    "2026-11-27": {
+     "minutes": 240,
+     "met": true
+    },
+    "2026-11-28": {
+     "minutes": 100,
+     "met": false
+    },
+    "2026-11-29": {
+     "minutes": 0,
+     "met": false
+    },
+    "2026-11-30": {
+     "minutes": 240,
+     "met": true
+    },
+    "2026-12-01": {
+     "minutes": 130,
+     "met": false
+    }
+   },
+   "days_met": 5,
+   "colors": "At Most: hijau jika <= target, merah jika > target. At Least: hijau jika >= target, merah jika di bawah target."
+  },
+  {
+   "rule_id": "rule_0002",
+   "subject": "Scroll/Terbuang",
+   "rule": "at_most",
+   "target_min": 60,
+   "period": "day",
+   "results": {
+    "2026-11-02": {
+     "minutes": 50,
+     "met": true
+    },
+    "2026-11-03": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-11-04": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-11-05": {
+     "minutes": 60,
+     "met": true
+    },
+    "2026-11-06": {
+     "minutes": 80,
+     "met": false
+    },
+    "2026-11-07": {
+     "minutes": 50,
+     "met": true
+    },
+    "2026-11-08": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-11-09": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-11-10": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-11-11": {
+     "minutes": 40,
+     "met": true
+    },
+    "2026-11-12": {
+     "minutes": 70,
+     "met": false
+    },
+    "2026-11-13": {
+     "minutes": 90,
+     "met": false
+    },
+    "2026-11-14": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-11-15": {
+     "minutes": 50,
+     "met": true
+    },
+    "2026-11-16": {
+     "minutes": 10,
+     "met": true
+    },
+    "2026-11-17": {
+     "minutes": 100,
+     "met": false
+    },
+    "2026-11-18": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-11-19": {
+     "minutes": 70,
+     "met": false
+    },
+    "2026-11-20": {
+     "minutes": 70,
+     "met": false
+    },
+    "2026-11-21": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-11-22": {
+     "minutes": 60,
+     "met": true
+    },
+    "2026-11-23": {
+     "minutes": 50,
+     "met": true
+    },
+    "2026-11-24": {
+     "minutes": 120,
+     "met": false
+    },
+    "2026-11-25": {
+     "minutes": 40,
+     "met": true
+    },
+    "2026-11-26": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-11-27": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-11-28": {
+     "minutes": 70,
+     "met": false
+    },
+    "2026-11-29": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-11-30": {
+     "minutes": 0,
+     "met": true
+    },
+    "2026-12-01": {
+     "minutes": 80,
+     "met": false
+    }
+   },
+   "days_met": 21,
+   "colors": "At Most: hijau jika <= target, merah jika > target. At Least: hijau jika >= target, merah jika di bawah target."
+  },
+  {
+   "rule_id": "rule_0003",
+   "subject": "Olahraga",
+   "rule": "at_least",
+   "target_min": 90,
+   "period": "week",
+   "results": {
+    "2026-11-02": {
+     "minutes": 190,
+     "met": true
+    },
+    "2026-11-09": {
+     "minutes": 220,
+     "met": true
+    },
+    "2026-11-16": {
+     "minutes": 180,
+     "met": true
+    },
+    "2026-11-23": {
+     "minutes": 180,
+     "met": true
+    }
+   },
+   "weeks_met": 4,
+   "colors": "At Most: hijau jika <= target, merah jika > target. At Least: hijau jika >= target, merah jika di bawah target."
+  },
+  {
+   "rule_id": "rule_0004",
+   "subject": "Tidur",
+   "rule": "at_least",
+   "target_min": 420,
+   "period": "day",
+   "results": {
+    "2026-11-02": {
+     "minutes": 390,
+     "met": false
+    },
+    "2026-11-03": {
+     "minutes": 430,
+     "met": true
+    },
+    "2026-11-04": {
+     "minutes": 330,
+     "met": false
+    },
+    "2026-11-05": {
+     "minutes": 420,
+     "met": true
+    },
+    "2026-11-06": {
+     "minutes": 360,
+     "met": false
+    },
+    "2026-11-07": {
+     "minutes": 420,
+     "met": true
+    },
+    "2026-11-08": {
+     "minutes": 450,
+     "met": true
+    },
+    "2026-11-09": {
+     "minutes": 440,
+     "met": true
+    },
+    "2026-11-10": {
+     "minutes": 400,
+     "met": false
+    },
+    "2026-11-11": {
+     "minutes": 450,
+     "met": true
+    },
+    "2026-11-12": {
+     "minutes": 370,
+     "met": false
+    },
+    "2026-11-13": {
+     "minutes": 350,
+     "met": false
+    },
+    "2026-11-14": {
+     "minutes": 430,
+     "met": true
+    },
+    "2026-11-15": {
+     "minutes": 430,
+     "met": true
+    },
+    "2026-11-16": {
+     "minutes": 440,
+     "met": true
+    },
+    "2026-11-17": {
+     "minutes": 360,
+     "met": false
+    },
+    "2026-11-18": {
+     "minutes": 460,
+     "met": true
+    },
+    "2026-11-19": {
+     "minutes": 330,
+     "met": false
+    },
+    "2026-11-20": {
+     "minutes": 350,
+     "met": false
+    },
+    "2026-11-21": {
+     "minutes": 420,
+     "met": true
+    },
+    "2026-11-22": {
+     "minutes": 500,
+     "met": true
+    },
+    "2026-11-23": {
+     "minutes": 360,
+     "met": false
+    },
+    "2026-11-24": {
+     "minutes": 320,
+     "met": false
+    },
+    "2026-11-25": {
+     "minutes": 410,
+     "met": false
+    },
+    "2026-11-26": {
+     "minutes": 480,
+     "met": true
+    },
+    "2026-11-27": {
+     "minutes": 320,
+     "met": false
+    },
+    "2026-11-28": {
+     "minutes": 450,
+     "met": true
+    },
+    "2026-11-29": {
+     "minutes": 490,
+     "met": true
+    },
+    "2026-11-30": {
+     "minutes": 520,
+     "met": true
+    },
+    "2026-12-01": {
+     "minutes": 310,
+     "met": false
+    }
+   },
+   "days_met": 16,
+   "colors": "At Most: hijau jika <= target, merah jika > target. At Least: hijau jika >= target, merah jika di bawah target."
+  }
+ ],
+ "correlations": {
+  "mood_vs_sleep_prev_night": {
+   "n": 29,
+   "pearson": 0.4462,
+   "sufficient": true
+  }
+ },
+ "finance": {
+  "2026-11": {
+   "locked": true,
+   "flows": {
+    "outcome": 5115500,
+    "income": 6750000,
+    "reserved": 500000
+   },
+   "auto_reserved": [],
+   "categories": {
+    "Food & Drinks": {
+     "budget": 2650000,
+     "outcome": 2238000,
+     "reserved": 0,
+     "used": 2238000,
+     "pct": 0.8445,
+     "status": "warning",
+     "budget_source": "default"
+    },
+    "Transport": {
+     "budget": 750000,
+     "outcome": 518500,
+     "reserved": 0,
+     "used": 518500,
+     "pct": 0.6913,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Shopping": {
+     "budget": 550000,
+     "outcome": 649000,
+     "reserved": 0,
+     "used": 649000,
+     "pct": 1.18,
+     "status": "over",
+     "budget_source": "default"
+    },
+    "Bills & Utilities": {
+     "budget": 1050000,
+     "outcome": 630000,
+     "reserved": 0,
+     "used": 630000,
+     "pct": 0.6,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Health": {
+     "budget": 200000,
+     "outcome": 85000,
+     "reserved": 0,
+     "used": 85000,
+     "pct": 0.425,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Education": {
+     "budget": 550000,
+     "outcome": 270000,
+     "reserved": 0,
+     "used": 270000,
+     "pct": 0.4909,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Entertainment": {
+     "budget": 300000,
+     "outcome": 265000,
+     "reserved": 0,
+     "used": 265000,
+     "pct": 0.8833,
+     "status": "warning",
+     "budget_source": "default"
+    },
+    "Personal Care": {
+     "budget": 250000,
+     "outcome": 145000,
+     "reserved": 0,
+     "used": 145000,
+     "pct": 0.58,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Home": {
+     "budget": 450000,
+     "outcome": 130000,
+     "reserved": 0,
+     "used": 130000,
+     "pct": 0.2889,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Gifts & Donations": {
+     "budget": 300000,
+     "outcome": 150000,
+     "reserved": 0,
+     "used": 150000,
+     "pct": 0.5,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Other": {
+     "budget": 100000,
+     "outcome": 35000,
+     "reserved": 0,
+     "used": 35000,
+     "pct": 0.35,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Savings": {
+     "budget": null,
+     "outcome": 0,
+     "reserved": 500000,
+     "used": 500000,
+     "pct": null,
+     "status": null,
+     "budget_source": null
+    }
+   }
+  },
+  "2026-12": {
+   "locked": false,
+   "flows": {
+    "outcome": 87500,
+    "reserved": 1434500
+   },
+   "auto_reserved": [
+    1134500
+   ],
+   "categories": {
+    "Food & Drinks": {
+     "budget": 2850000,
+     "outcome": 67500,
+     "reserved": 0,
+     "used": 67500,
+     "pct": 0.0237,
+     "status": "ok",
+     "budget_source": "override"
+    },
+    "Transport": {
+     "budget": 750000,
+     "outcome": 20000,
+     "reserved": 0,
+     "used": 20000,
+     "pct": 0.0267,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Shopping": {
+     "budget": 550000,
+     "outcome": 0,
+     "reserved": 0,
+     "used": 0,
+     "pct": 0.0,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Bills & Utilities": {
+     "budget": 1050000,
+     "outcome": 0,
+     "reserved": 0,
+     "used": 0,
+     "pct": 0.0,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Health": {
+     "budget": 200000,
+     "outcome": 0,
+     "reserved": 0,
+     "used": 0,
+     "pct": 0.0,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Education": {
+     "budget": 550000,
+     "outcome": 0,
+     "reserved": 0,
+     "used": 0,
+     "pct": 0.0,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Entertainment": {
+     "budget": 300000,
+     "outcome": 0,
+     "reserved": 0,
+     "used": 0,
+     "pct": 0.0,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Personal Care": {
+     "budget": 250000,
+     "outcome": 0,
+     "reserved": 0,
+     "used": 0,
+     "pct": 0.0,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Home": {
+     "budget": 450000,
+     "outcome": 0,
+     "reserved": 0,
+     "used": 0,
+     "pct": 0.0,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Gifts & Donations": {
+     "budget": 300000,
+     "outcome": 0,
+     "reserved": 0,
+     "used": 0,
+     "pct": 0.0,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Other": {
+     "budget": 100000,
+     "outcome": 0,
+     "reserved": 0,
+     "used": 0,
+     "pct": 0.0,
+     "status": "ok",
+     "budget_source": "default"
+    },
+    "Savings": {
+     "budget": null,
+     "outcome": 0,
+     "reserved": 1434500,
+     "used": 1434500,
+     "pct": null,
+     "status": null,
+     "budget_source": null
+    }
+   }
+  }
+ }
+}

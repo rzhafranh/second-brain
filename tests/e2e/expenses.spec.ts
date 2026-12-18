@@ -1,0 +1,11 @@
+import { test, expect } from '@playwright/test';
+test('Expenses quick add multi-category proof budget filtering journal and trash', async ({ page }) => {
+  await page.goto('/expenses'); await page.getByRole('button', { name: 'Tambah transaksi', exact: true }).click();
+  const dialog = page.getByRole('dialog'); await dialog.getByLabel('Nama', { exact: true }).fill('Bukti belanja browser'); await dialog.getByLabel('Shopping', { exact: true }).check(); await dialog.getByLabel('Transport', { exact: true }).check(); await dialog.getByLabel('Jumlah IDR', { exact: true }).fill('150000'); await dialog.getByRole('button', { name: 'Simpan', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Bukti belanja browser', exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Bukti belanja browser', exact: true }).click(); await dialog.getByLabel('Tambah bukti', { exact: true }).setInputFiles({ name: 'CON.pdf', mimeType: 'application/pdf', buffer: Buffer.from('%PDF-1.7\n%%EOF') }); await expect(dialog.getByRole('link', { name: 'proof_CON.pdf' })).toBeVisible(); await dialog.getByRole('button', { name: 'Batal', exact: true }).click();
+  await page.getByLabel('Budget per kategori Transport', { exact: true }).fill('200000'); await page.getByLabel('Budget per kategori Transport', { exact: true }).press('Tab');
+  await expect(page.getByLabel('Budget per kategori Transport', { exact: true })).toHaveValue('200000');
+  const result = await (await page.request.get('/api/transactions')).json(); const row = result.transactions.find((r: { name: string }) => r.name === 'Bukti belanja browser'); expect(row.category_ids).toHaveLength(2); const summary = await (await page.request.get(`/api/journal?date=${row.date}`)).json(); expect(summary.summary.expense_total).toBeGreaterThanOrEqual(150000);
+  expect((await page.request.delete(`/api/transactions?id=${row.id}`)).ok()).toBe(true); const trash = await (await page.request.get('/api/trash')).json(); expect(trash.some((r: { id: string; kind: string }) => r.id === row.id && r.kind === 'transaction')).toBe(true); expect((await page.request.post('/api/trash', { data: { id: row.id, action: 'restore', kind: 'transaction' } })).ok()).toBe(true);
+});

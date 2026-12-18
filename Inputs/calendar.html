@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mockup Kalender Second Brain (Plan, Actual, Realization)</title>
+<!-- Klasifikasi: INTERNAL. Mockup mandiri: buka langsung di browser, tanpa server. Referensi visual, bukan kode produksi. -->
+<style>
+:root{--bg:#fff;--sub:#F7F8FA;--bd:#E4E7EB;--tx:#1F2933;--mu:#52606D;--ac:#3E5C76;--ok:#1B7A34;--bad:#C92A2A}
+@media(prefers-color-scheme:dark){:root{--bg:#16191D;--sub:#1D2126;--bd:#2E343C;--tx:#E6EAEE;--mu:#A5B0BC;--ac:#9DB4C8;--ok:#69DB7C;--bad:#FF8787}}
+*{box-sizing:border-box}body{margin:0;font:14px/20px Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+h1,h2{font-family:'Raela Grotesque',Inter,sans-serif;margin:0}
+.app{display:flex;min-height:100vh}.side{width:200px;border-right:1px solid var(--bd);padding:12px;display:flex;flex-direction:column;background:var(--sub)}
+.side a{padding:6px 8px;border-radius:6px;color:var(--mu)}.side a.on{background:var(--bg);color:var(--tx);font-weight:600}.side .set{margin-top:auto}
+main{flex:1;padding:16px 24px;max-width:1100px}.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.seg{display:inline-flex;border:1px solid var(--bd);border-radius:6px;overflow:hidden}.seg button{border:0;background:var(--bg);color:var(--tx);padding:6px 12px;cursor:pointer;font:inherit}
+.seg button.on{background:var(--ac);color:var(--bg)}.btn{border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:6px;padding:6px 12px;cursor:pointer;font:inherit}
+.timer{margin-left:auto;display:flex;gap:8px;align-items:center;color:var(--bad);font-weight:600}.dot{width:8px;height:8px;border-radius:50%;background:var(--bad);animation:p 1.2s infinite}
+@keyframes p{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){.dot,.lock{animation:none}}
+.wrap{display:grid;grid-template-columns:1fr 260px;gap:16px}.grid{position:relative;margin-left:48px;border-left:1px solid var(--bd);
+background:repeating-linear-gradient(to bottom,var(--bd) 0 1px,transparent 1px 72px),repeating-linear-gradient(to bottom,transparent 0 11px,rgba(128,128,128,.12) 11px 12px)}
+.lbl{position:absolute;left:-48px;font-size:12px;color:var(--mu)}.blk{position:absolute;border-radius:6px;padding:2px 6px;font-size:12px;overflow:hidden;line-height:15px}
+.hatch{position:absolute;background:repeating-linear-gradient(45deg,transparent 0 6px,rgba(128,128,128,.18) 6px 7px)}.now{position:absolute;left:0;right:0;border-top:2px solid var(--bad)}
+.gap{position:absolute;border:1px dotted var(--mu);border-radius:6px}.lock{position:absolute;background:rgba(201,42,42,.18);border:2px solid var(--bad);border-radius:6px;animation:p 1.2s infinite;font-size:12px;padding:2px 6px;color:var(--bad)}
+.card{border:1px solid var(--bd);border-radius:8px;padding:12px;margin-bottom:12px}.card h2{font-size:16px;margin-bottom:6px}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:8px 16px;border-radius:8px;display:none}
+.mu{color:var(--mu);font-size:12px}
+</style></head><body><div class="app">
+<nav class="side"><b style="margin-bottom:8px">Second Brain</b><a>Dashboard</a><a class="on">Kalender</a><a>Insights</a><a>Habits</a><a>Jurnal</a><a>Expenses</a><a>Tasks</a><a>Resources</a><a>PARA</a><a class="set">Settings</a></nav>
+<main><div style="display:flex;align-items:center"><h1>Kalender</h1><div class="timer"><span class="dot"></span><span id="tt">00:50:12 · Deep Work</span></div></div>
+<div class="bar"><div class="seg" id="layers"><button data-l="plan">Plan</button><button data-l="actual">Actual</button><button data-l="rz" class="on">Realization</button></div>
+<div class="seg"><button class="on">Hari</button><button>Minggu</button><button>Bulan</button></div><span>Rabu, 02 Des 2026</span>
+<button class="btn" id="cp" style="display:none">Salin Plan ke Actual (Fill the Gap)</button><button class="btn" id="cr" style="display:none">Replace</button></div>
+<div class="mu" id="hint"></div>
+<div class="wrap"><div class="grid" id="g"></div><aside>
+<div class="card"><h2>Ringkasan hari (sampai 11.40)</h2><div>Terlacak 5j10m · Tak tercatat 30m</div></div>
+<div class="card"><h2>Aturan waktu</h2><div>Deep Work ≥ 4j: 3j10m <span class="bad">● Belum tercapai (merah)</span></div><div>Scroll ≤ 1j: 20m <span class="ok">● Aman (hijau)</span></div><div class="mu">Tidak ada warna kuning.</div></div>
+<div class="card"><h2>Coba aturan (Actual)</h2><button class="btn" data-e="o">Isi 10.00-11.00</button> <button class="btn" data-e="f">Isi 11.40-12.00</button> <button class="btn" data-e="t">Isi 10.50-11.10</button></div>
+<div class="card mu">Realization hanya-lihat. Plan putus-putus (lebar penuh); Actual solid (75%, rata kanan). Area berarsir = setelah sekarang.</div></aside></div></main></div><div id="toast"></div>
+<script>
+const NOW=700,T0=360,TE=840,H=72/60,C={p:['#E3EBFF','#1E3A8A'],r:['#FFEAD2','#7A3E00'],t:['#FFE0E0','#8A1C1C']};
+const PLAN=[[360,390,'Mandi & Rapi','r'],[390,420,'Sarapan','r'],[420,470,'Berangkat','r'],[480,660,'Revisi bab 1 skripsi · Deep Work','p'],[660,720,'Balas email','p'],[720,780,'Makan siang','r'],[780,840,'Latihan SQL','p']];
+const ACT=[[370,400,'Mandi & Rapi','r'],[400,420,'Sarapan','r'],[420,470,'Berangkat','r'],[490,630,'Revisi bab 1 skripsi · Deep Work','p'],[630,650,'Kebablasan scroll','t']];
+const hm=m=>String(m/60|0).padStart(2,'0')+'.'+String(m%60).padStart(2,'0');let L='rz';
+function draw(){const g=document.getElementById('g');g.style.height=(TE-T0)*H+'px';let h='';
+for(let m=T0;m<=TE;m+=60)h+=`<div class="lbl" style="top:${(m-T0)*H-8}px">${hm(m)}</div>`;
+const blk=(b,pl)=>{const rz=L==='rz',left=pl?0:(rz?25:0),w=pl?100:(rz?75:100),c=C[b[3]];
+return `<div class="blk" title="${b[2]}" style="top:${(b[0]-T0)*H}px;height:${(b[1]-b[0])*H-1}px;left:${left}%;width:${w}%;background:${c[0]};color:${c[1]};border:1px ${pl?'dashed':'solid'} ${c[1]};padding-right:${pl&&rz?'76%':'6px'};z-index:${pl?1:2}">${b[2]} · ${hm(b[0])}–${hm(b[1])}</div>`};
+if(L!=='actual')PLAN.forEach(b=>h+=blk(b,true));if(L!=='plan')ACT.forEach(b=>h+=blk(b,false));
+const lane=L==='rz'?'left:25%;width:75%':'left:0;width:100%';
+if(L!=='plan'){h+=`<div class="lock" style="top:${(650-T0)*H}px;height:${(NOW-650)*H}px;${lane}">Timer berjalan (terkunci) 10.50–sekarang</div><div class="gap" style="top:${(470-T0)*H}px;height:${20*H}px;${lane}"></div><div class="hatch" style="top:${(NOW-T0)*H}px;height:${(TE-NOW)*H}px;${lane}"></div>`}
+h+=`<div class="now" style="top:${(NOW-T0)*H}px"></div>`;g.innerHTML=h;
+document.getElementById('cp').style.display=document.getElementById('cr').style.display=L==='actual'?'':'none';
+document.getElementById('hint').textContent={plan:'Plan: dapat dibuat untuk hari mana pun. Tidak ada overlap dalam layer.',actual:'Actual: tidak boleh melewati sekarang (11.40). Rentang timer terkunci.',rz:'Realization: hanya-lihat. Edit di tampilan Plan atau Actual.'}[L]}
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',3000)}
+document.getElementById('layers').onclick=e=>{const l=e.target.dataset.l;if(!l)return;L=l;[...e.currentTarget.children].forEach(b=>b.classList.toggle('on',b.dataset.l===l));draw()};
+document.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{if(L!=='actual'){toast('Pindah ke tampilan Actual untuk mencoba.');return}
+toast({o:'Blok tidak boleh overlap. Hanya bagian yang kosong yang dapat diisi.',f:'Blok Actual tidak boleh melewati waktu sekarang (batas: 11.40).',t:'Rentang ini sedang dipakai timer.'}[b.dataset.e])});
+document.getElementById('cp').onclick=()=>toast('Fill the Gap: hanya bagian Actual yang kosong diisi dari Plan, sampai 11.40; rentang timer dilewati.');
+document.getElementById('cr').onclick=()=>toast('Replace: blok yang tertutup penuh dihapus, yang sebagian dipangkas. Urungkan dalam 10 detik.');
+let s=50*60+12;setInterval(()=>{s++;document.getElementById('tt').textContent=[s/3600|0,s/60%60|0,s%60].map(x=>String(x).padStart(2,'0')).join(':')+' · Deep Work'},1000);draw();
+</script></body></html>

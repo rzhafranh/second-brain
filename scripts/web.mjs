@@ -1,0 +1,12 @@
+import { spawn } from 'node:child_process';
+import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import { requireDatabaseReady } from './database-status.mjs';
+const root = fileURLToPath(new URL('../', import.meta.url));
+process.loadEnvFile && (() => { try { process.loadEnvFile(path.join(root, '.env')); } catch (e) { if (e.code !== 'ENOENT') throw e; } })();
+if (!requireDatabaseReady()) process.exit(1);
+const require = createRequire(path.join(root, 'apps/web/package.json'));
+const child = spawn(process.execPath, [require.resolve('next/dist/bin/next'), process.argv[2] ?? 'dev', '--hostname', '127.0.0.1', '--port', process.env.WEB_PORT ?? '3000'], { stdio: 'inherit', env: { ...process.env, SECOND_BRAIN_ROOT: root, NEXT_TELEMETRY_DISABLED: '1' } });
+child.on('exit', code => process.exit(code ?? 1));
+for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => child.kill(signal));

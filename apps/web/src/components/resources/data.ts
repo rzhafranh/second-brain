@@ -1,0 +1,4 @@
+import { z } from 'zod';
+export const resourceSchema = z.object({ id: z.string(), name: z.string(), url: z.string().nullable(), domain: z.string().nullable(), description: z.string(), type_id: z.string().nullable(), status: z.enum(['inbox', 'not_reviewed', 'in_reviewing', 'reviewed']), pinned: z.boolean(), notes_md: z.string(), added_date: z.string(), project_id: z.string().nullable(), area_id: z.string().nullable(), archived_at: z.string().nullable(), tags: z.array(z.string()), name_highlight: z.string().optional(), description_highlight: z.string().optional(), notes_highlight: z.string().optional(), tags_highlight: z.string().optional() });
+export const resourceTypeSchema = z.object({ id: z.string(), name: z.string(), color: z.string() });
+export type Resource = z.infer<typeof resourceSchema>;

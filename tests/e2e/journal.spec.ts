@@ -1,0 +1,10 @@
+import { test, expect } from '@playwright/test';
+test('Journal autosave structured content Markdown habit integration search and trash restore', async ({ page }) => {
+  await page.goto('/journal'); await page.getByLabel('Mood', { exact: true }).click(); await page.getByRole('button', { name: /^Happy [1-5]$/ }).click(); await page.getByLabel('Judul', { exact: true }).fill('Awal catatan browser'); await expect(page.getByRole('status').filter({ hasText: 'Saved' })).toBeVisible();
+  await page.getByLabel('Judul', { exact: true }).fill('Catatan browser'); await page.getByLabel('Pelajaran', { exact: true }).fill('Belajar autosave'); await page.getByRole('textbox', { name: 'Catatan jurnal' }).fill('Refleksi unik hari ini'); await expect(page.getByRole('status').filter({ hasText: 'Saved' })).toBeVisible();
+  await page.reload(); await expect(page.getByLabel('Judul', { exact: true })).toHaveValue('Catatan browser'); await expect(page.getByRole('textbox', { name: 'Catatan jurnal' })).toContainText('Refleksi unik');
+  await page.getByLabel('Cari jurnal').fill('autosave'); await expect(page.locator('.ui-list-row').filter({ hasText: 'Catatan browser' })).toBeVisible(); await page.getByLabel('Cari jurnal').fill('');
+  const response = await page.request.get('/api/habits'); const result = await response.json(); const journal = result.habits.find((h: { builtin: string }) => h.builtin === 'journal'); expect(result.days[0].rows.find((r: { habit_id: string }) => r.habit_id === journal.id).completed).toBe(true);
+  await page.locator('button.ui-destructive').filter({ hasText: /^Hapus$/ }).click(); await page.getByRole('dialog').getByRole('button', { name: 'Hapus', exact: true }).click(); await page.getByRole('button', { name: 'Sampah jurnal', exact: true }).click(); await expect(page.getByText('Catatan browser', { exact: true })).toBeVisible(); await page.getByRole('button', { name: 'Pulihkan', exact: true }).click();
+  await page.getByRole('button', { name: 'Mingguan', exact: true }).click(); await expect(page.getByText('Refleksi tersimpan otomatis. Minggu selalu dimulai Senin.')).toBeVisible();
+});
